@@ -1,0 +1,257 @@
+{
+  "lang": "ru",
+  "fileName": "Grisha_Barseghyan",
+  "name": "Гриша Барсегян",
+  "title": "Senior Full-stack разработчик (Node.js · TypeScript · React · PostgreSQL)",
+  "photo": "",
+  "contacts": {
+    "location": "Ереван, Армения · удалённо (UTC+4)",
+    "email": "grisha.barseghyan@gmail.com",
+    "phone": "+374 55 712369",
+    "telegram": "@tenshiok",
+    "linkedin": "linkedin.com/in/grisha-barseghyan-3a3984147",
+    "github": "github.com/tenshi1994/code-samples",
+    "website": ""
+  },
+  "summary": "Senior Full-stack разработчик, 12 лет опыта; TypeScript и Node.js (NestJS, Express, Koa) основной стек с 2020 года. Развивал большую действующую платформу Forex / Prop Firm CRM (до 40+ брокеров на пике, у клиентов до 80 000+ трейдеров): админ-панель и кабинет трейдера на Angular, API на Node.js / NestJS, PostgreSQL / MySQL / MongoDB, Redis и очереди, платежи и KYC. Работал с React, Next.js и Vue.js. Диагностика по логам и метрикам (Sentry, Grafana), Docker, GitLab CI, Nginx, Git, безопасность приложений, code review и менторинг. Ежедневно использую AI-инструменты (Cursor, Claude).",
+  "skills": [
+    {
+      "group": "Backend",
+      "items": [
+        "Node.js",
+        "TypeScript",
+        "NestJS",
+        "Express",
+        "Koa.js",
+        "проектирование REST API",
+        "Swagger",
+        "PHP",
+        "Laravel"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "items": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Angular",
+        "Vue.js"
+      ]
+    },
+    {
+      "group": "Данные и инфраструктура",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "Docker",
+        "Nginx",
+        "GitLab CI",
+        "CI/CD",
+        "Linux (CentOS)",
+        "AWS",
+        "Kubernetes",
+        "Kafka",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "group": "Инструменты и практики",
+      "items": [
+        "Git",
+        "Sentry",
+        "Grafana",
+        "code review",
+        "менторинг",
+        "PHPUnit",
+        "Mocha / Chai",
+        "AI-assisted development (Cursor, Claude)"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Kenmore Design",
+      "role": "Senior Full Stack Developer",
+      "location": "удалённо",
+      "start": "конец 2020",
+      "end": "2026-10",
+      "stack": [
+        "Node.js",
+        "NestJS",
+        "TypeScript",
+        "Angular",
+        "PHP",
+        "Vue.js",
+        "Laravel",
+        "MongoDB",
+        "MySQL",
+        "Redis",
+        "MetaTrader 4/5",
+        "cTrader",
+        "CentOS"
+      ],
+      "bullets": [
+        "Разрабатывал платформу второго поколения Forex / Prop Firm CRM (с 2023 года) для розничных и проп-трейдинг-брокеров (MT4, MT5, cTrader, DXtrade): админ-панель и кабинет трейдера на Angular, API на Node.js / NestJS. Клиенты — от брокеров с менее чем 2 000 трейдеров до 80 000+; на пике более 40 брокеров.",
+        "Отвечал за серверы на CentOS и деплой; проводил code review и менторил джунов.",
+        "Сделал программу лояльности: уровни трейдеров по месячному объёму торгов, баллы, кэшбэк, отчёты и email-уведомления.",
+        "Реализовал бонусные механики: депозитные бонусы, refer-a-friend, JPY-бонусы, Turbo Deposit, торговые конкурсы.",
+        "Интегрировал SumSub AutoKYC, CampaignMonitor и HubSpot; сделал инструменты массовых рассылок с фильтрами по странам и языкам, очередями и лимитами скорости.",
+        "Переработал процессы вывода средств: обработка крупных выводов, проверки, банковские реквизиты, уведомления финансового отдела.",
+        "Написал скрипты массового обновления счетов MT4 и выгрузки отчётов; ребрендировал CRM и Traders Room под клиентов."
+      ]
+    },
+    {
+      "company": "Doxx",
+      "role": "Senior Full Stack Developer",
+      "location": "Подработка",
+      "start": "2024-05",
+      "end": "2024-12",
+      "stack": [],
+      "bullets": [
+        "Сделал новый корпоративный сайт IT-интегратора на админ-модуле Yii2, который написал с нуля: inline-редактирование страниц и мультиязычный контент на JSON-конфигах (услуги, отрасли, пакеты, партнёры, формы заявок)."
+      ]
+    },
+    {
+      "company": "Diavant",
+      "role": "Senior Full Stack Developer",
+      "location": "Подработка",
+      "start": "2022-08",
+      "end": "2022-12",
+      "stack": [],
+      "bullets": [
+        "Сделал с нуля сайт поставщика медицинского оборудования на админ-модуле Yii2 собственной разработки (inline-редактирование, мультиязычность, JSON-конфиги), а также каталог товаров и конфигуратор оборудования."
+      ]
+    },
+    {
+      "company": "Lovata (проект Aduna)",
+      "role": "Senior Full Stack Developer",
+      "location": "удалённо",
+      "start": "2020",
+      "end": "",
+      "stack": [
+        "PHP 8",
+        "Laravel 8",
+        "PostgreSQL",
+        "Redis",
+        "Docker"
+      ],
+      "bullets": [
+        "Написал бэкенд Aduna, B2B SaaS-платформы, которая собирает данные школ в аналитику и прогнозные модели, на Laravel 8 / PHP 8 с модульной архитектурой: школы, дашборды и виджеты отчётов, комментарии, уведомления, права доступа, файловое хранилище.",
+        "Спроектировал версионируемые REST API с DTO, политиками доступа и документацией Swagger; админ-панель на Filament.",
+        "Следил за качеством кода: PHPUnit, PHPStan/Larastan, PHP CS Fixer, pre-commit-хуки GrumPHP."
+      ]
+    },
+    {
+      "company": "Cryptorobotics",
+      "role": "Senior Full Stack Developer",
+      "location": "удалённо",
+      "start": "2018",
+      "end": "2020",
+      "stack": [
+        "PHP",
+        "Slim 3",
+        "Smarty",
+        "MySQL",
+        "Redis"
+      ],
+      "bullets": [
+        "Сделал раздел торговых ботов в облачном торговом терминале для криптобирж (Binance, Bybit, OKX и др.): список ботов, создание и редактирование, баланс и прибыль, Top Bots, умные стратегии, калькулятор и статистика.",
+        "Реализовал сигналы и автоследование, ордера Bybit, шаблоны inverse-фьючерсов; добавил платёжный метод Cardex, промокоды и скидки.",
+        "Сделал разделы админки (боты, подписки, PRO-аккаунты, партнёры, промокоды); мобильная адаптация и локализации (EN, RU, ES, JP, KR)."
+      ]
+    },
+    {
+      "company": "BibeCoffee",
+      "role": "Full Stack Developer",
+      "location": "IoT-стартап, Афины",
+      "start": "2018-02",
+      "end": "2018-12",
+      "stack": [],
+      "bullets": [
+        "Сделал API телеметрии для IoT-модулей кофемашин (чашки в день и месяц, прогноз на месяц, расход воды, очистка, GPS, статус питания).",
+        "Сделал дашборд, клиентов, точки продаж и заказы; уведомления в реальном времени через Redis Pub/Sub, Node.js и Socket.io."
+      ]
+    },
+    {
+      "company": "HotelInstinct",
+      "role": "Full Stack Developer",
+      "location": "Подработка",
+      "start": "2017-01",
+      "end": "2018-02",
+      "stack": [],
+      "bullets": [
+        "Дорабатывал сервисы бронирования, ценообразования и рассылок облачной системы управления отелями и хостелами; channel manager для Ostrovok, Expedia, Bronevik, AxisRooms."
+      ]
+    },
+    {
+      "company": "Tymlez",
+      "role": "Full Stack Developer",
+      "location": "Подработка",
+      "start": "2017-01",
+      "end": "2018-02",
+      "stack": [],
+      "bullets": [
+        "Сделал плагины для блокчейн-платформы зелёной энергетики и ESG: сервис email- и SMS-верификации пользователей, компонент редактора Polymer TinyMCE, приложение SCUK с ролями.",
+        "E2E-тесты на Mocha, Chai и Nightmare."
+      ]
+    },
+    {
+      "company": "Academy of Development",
+      "role": "Middle/Senior Full Stack Developer",
+      "location": "Ереван",
+      "start": "2016-09",
+      "end": "2018-02",
+      "stack": [],
+      "bullets": [
+        "FalconSender (email-маркетинг): редактор и превью шаблонов, кампании, подписчики, правки API и AJAX, SEO, аналитика, reCAPTCHA (около 30 задач).",
+        "Importify, Zonify, Expressfy: расширения Chrome для дропшиппинга на Shopify, импорт товаров с AliExpress, Alibaba, DHgate, Gearbest, Taobao и Amazon."
+      ]
+    },
+    {
+      "company": "Фриланс",
+      "role": "Full Stack Web Developer",
+      "location": "",
+      "start": "2014-08",
+      "end": "2016-07",
+      "stack": [],
+      "bullets": [
+        "Делал сайты для частных клиентов и малого бизнеса от дизайна до запуска: лендинги, корпоративные сайты, интернет-магазины.",
+        "Верстал адаптивные страницы по макетам, писал бэкенды на PHP и MySQL с формами, админками и каталогами товаров.",
+        "Работал напрямую с клиентами: требования, оценки, сдача."
+      ]
+    }
+  ],
+  "projects": [],
+  "education": [
+    {
+      "institution": "Национальный политехнический университет Армении",
+      "degree": "Бакалавр, телекоммуникации",
+      "start": "2010",
+      "end": "2014"
+    },
+    {
+      "institution": "Политехнический университет Турина (Politecnico di Torino)",
+      "degree": "Бакалавр, телекоммуникации",
+      "start": "2013",
+      "end": "2014"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Армянский",
+      "level": "родной"
+    },
+    {
+      "name": "Русский",
+      "level": "свободно"
+    },
+    {
+      "name": "Английский",
+      "level": "B2"
+    }
+  ],
+  "extra": []
+}
