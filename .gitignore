@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+*.tmp
+
+# сгенерированный HTML (PDF оставляем — удобно открыть с GitHub)
+cv/*.html
+applications/**/cv.html
+
+# сессии и секреты MCP
+config/telegram/
+*.session
+session.json

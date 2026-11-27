@@ -1,0 +1,19 @@
+# Пример конфига для Telegram MCP (github.com/Prgebish/mcp-telegram).
+# Скопируй в config/telegram/config.yaml (эта папка в .gitignore).
+# Доступ по умолчанию закрыт: сервер видит только чаты, перечисленные ниже.
+# Права: read — читать, draft — сохранить черновик в чате (не отправляет),
+# send — отправлять, mark_read — отмечать прочитанным.
+# Для режима «готовит агент, отправляю я» давай только read + draft.
+
+telegram:
+  app_id: ${TG_APP_ID}
+  api_hash: ${TG_API_HASH}
+  session_path: ~/.config/mcp-telegram/session.json
+
+acl:
+  chats:
+    # Рекрутеры и HR-боты: добавляй по мере появления
+    - match: "@recruiter_username"
+      permissions: [read, draft]
+    # - match: "user:123456789"
+    #   permissions: [read, draft]

@@ -1,0 +1,9 @@
+{
+  "spreadsheetId": "",
+  "sheets": {
+    "full-time": "Full-time",
+    "remote": "Remote Dev",
+    "history": "History & Notes",
+    "blacklist": "Black list"
+  }
+}

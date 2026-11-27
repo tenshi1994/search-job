@@ -1,0 +1,263 @@
+{
+  "lang": "en",
+  "name": "Grisha Barseghyan",
+  "title": "Senior Backend / Full Stack Developer (Node.js · NestJS · PHP · Laravel)",
+  "photo": "",
+  "contacts": {
+    "location": "Yerevan, Armenia · Remote (UTC+4)",
+    "email": "grisha.barseghyan@gmail.com",
+    "phone": "+374 55 712369",
+    "telegram": "",
+    "linkedin": "",
+    "github": "",
+    "website": ""
+  },
+  "summary": "Senior Backend Developer with 12 years of experience building web platforms, CRMs and APIs. Recently worked on forex and prop-trading CRM systems used by dozens of brokers, including payment, KYC and third-party integrations. Strong in Node.js (NestJS, Express) and PHP (Laravel, Yii2), with experience in Angular, Vue.js, React, Next.js, MetaTrader 4/5 and cTrader integrations, CentOS server administration, code review and mentoring. Built a reusable Yii2 admin module for inline content editing and reused it across corporate sites and landing pages. Uses AI-assisted development tools (Cursor, Claude) daily. Currently learning Go.",
+  "skills": [
+    {
+      "group": "Backend",
+      "items": [
+        "Node.js",
+        "NestJS",
+        "Express",
+        "PHP",
+        "Laravel",
+        "Yii2",
+        "CodeIgniter",
+        "REST API design",
+        "Swagger"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "items": [
+        "TypeScript",
+        "Angular",
+        "Vue.js",
+        "React",
+        "Next.js"
+      ]
+    },
+    {
+      "group": "Data & Infra",
+      "items": [
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "Docker",
+        "Linux (CentOS)",
+        "Nginx",
+        "AWS",
+        "GitLab CI",
+        "CI/CD"
+      ]
+    },
+    {
+      "group": "Tools & Practices",
+      "items": [
+        "Git",
+        "Jira",
+        "Postman",
+        "Grafana",
+        "PHPUnit",
+        "Code review",
+        "Mentoring",
+        "AI-assisted development (Cursor, Claude)",
+        "Go (learning)"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Kenmore Design",
+      "role": "Senior Full Stack Developer",
+      "location": "Remote",
+      "start": "Late 2020",
+      "end": "2026-10",
+      "stack": [
+        "Node.js",
+        "NestJS",
+        "Express",
+        "TypeScript",
+        "Angular",
+        "React",
+        "PHP",
+        "Laravel",
+        "MongoDB",
+        "MySQL",
+        "Redis",
+        "AWS",
+        "MetaTrader 4/5",
+        "cTrader",
+        "GitLab CI",
+        "CentOS",
+        "Nginx"
+      ],
+      "bullets": [
+        "Developed the second-generation Forex / Prop Firm CRM platform (since 2023) for retail and prop-trading brokers (MT4, MT5, cTrader, DXtrade): Angular admin panel and trader portal, Node.js / NestJS API.",
+        "Maintained CentOS servers and deployments; ran code reviews and mentored junior developers.",
+        "Built a loyalty program: trader tiers based on monthly trading volume, points, cashback, reports and email notifications.",
+        "Delivered bonus systems: deposit bonuses, refer-a-friend, JPY bonuses, Turbo Deposit, trading contests.",
+        "Integrated automated client verification (SumSub AutoKYC), CampaignMonitor and HubSpot.",
+        "Built mass-mailing tools with country and language filters, send queues and rate limits.",
+        "Reworked withdrawal flows: large-withdrawal process, checks, bank details, finance notifications.",
+        "Wrote MT4 bulk account update scripts and report exports; rebranded the CRM and Traders Room for clients."
+      ]
+    },
+    {
+      "company": "Doxx",
+      "role": "Senior Full Stack Developer",
+      "location": "Yerevan",
+      "start": "2024-05",
+      "end": "2024-12",
+      "stack": [],
+      "bullets": [
+        "Built a new corporate website for an IT systems integrator on a Yii2 admin module I wrote from scratch: inline page editing and multilingual content driven by JSON configs (services, industries, bundles, partners, lead forms)."
+      ]
+    },
+    {
+      "company": "Diavant",
+      "role": "Senior Full Stack Developer",
+      "location": "Yerevan",
+      "start": "2022-08",
+      "end": "2022-12",
+      "stack": [],
+      "bullets": [
+        "Built the website of a medical equipment supplier from scratch on a Yii2 admin module I wrote (inline page editing, multilingual content, JSON configs), plus a product catalog and an equipment configurator."
+      ]
+    },
+    {
+      "company": "Lovata (project: Aduna)",
+      "role": "Senior Full Stack Developer",
+      "location": "Remote",
+      "start": "2020",
+      "end": "",
+      "stack": [
+        "PHP 8",
+        "Laravel 8",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "Laravel Sail",
+        "Sanctum",
+        "Spatie Permission"
+      ],
+      "bullets": [
+        "Built the backend of Aduna, a B2B SaaS platform that aggregates school data into analytics and predictive models, on Laravel 8 / PHP 8 with a modular architecture: schools, report dashboards and widgets, comments, notifications, permissions, file storage.",
+        "Designed versioned REST APIs with DTOs, access policies and Swagger docs; built the admin panel on Filament.",
+        "Maintained code quality with PHPUnit, PHPStan/Larastan, PHP CS Fixer and GrumPHP pre-commit hooks."
+      ]
+    },
+    {
+      "company": "Cryptorobotics",
+      "role": "Senior Full Stack Developer",
+      "location": "Remote",
+      "start": "2018",
+      "end": "2020",
+      "stack": [
+        "PHP",
+        "Slim 3",
+        "Smarty",
+        "MySQL",
+        "Redis",
+        "JWT",
+        "2FA (Google Authenticator)",
+        "PHPMailer"
+      ],
+      "bullets": [
+        "Built the trading bots section of a cloud trading terminal for crypto exchanges (Binance, Bybit, OKX and others): bot list, create and edit, balance and profit, Top Bots, smart strategies, calculator and statistics.",
+        "Implemented signals and auto-follow, Bybit orders, inverse futures templates, chart history intervals.",
+        "Added the Cardex payment method, payment popup, promo code and discount system.",
+        "Built admin panel sections (bots, subscriptions, PRO accounts, partners, promo codes); delivered mobile adaptation and localizations (EN, RU, ES, JP, KR)."
+      ]
+    },
+    {
+      "company": "BibeCoffee",
+      "role": "Full Stack Developer",
+      "location": "Athens-based IoT startup",
+      "start": "2018-02",
+      "end": "2018-12",
+      "stack": [],
+      "bullets": [
+        "Built the telemetry API for coffee machine IoT modules (cups per day and month, monthly forecast, water use, cleaning, GPS, power status).",
+        "Built the dashboard, customers, points of sale and orders; real-time notifications via Redis Pub/Sub, Node.js and Socket.io."
+      ]
+    },
+    {
+      "company": "HotelInstinct",
+      "role": "Full Stack Developer",
+      "location": "",
+      "start": "2017-01",
+      "end": "2018-02",
+      "stack": [],
+      "bullets": [
+        "Improved booking, pricing and mailing services of a cloud property management system for hotels and hostels; worked on the channel manager for Ostrovok, Expedia, Bronevik, AxisRooms."
+      ]
+    },
+    {
+      "company": "Tymlez",
+      "role": "Full Stack Developer",
+      "location": "",
+      "start": "2017-01",
+      "end": "2018-02",
+      "stack": [],
+      "bullets": [
+        "Built plugins for a blockchain platform for green energy and ESG: email and SMS user verification service, Polymer TinyMCE editor component, SCUK app with roles.",
+        "Wrote E2E tests with Mocha, Chai and Nightmare."
+      ]
+    },
+    {
+      "company": "Academy of Development",
+      "role": "Middle/Senior Full Stack Developer",
+      "location": "Yerevan",
+      "start": "2016-09",
+      "end": "2018-02",
+      "stack": [],
+      "bullets": [
+        "FalconSender (email marketing service): template editor and preview, campaigns and test emails, subscriber management, API and AJAX fixes, SEO, analytics, reCAPTCHA (about 30 tasks).",
+        "Importify, Zonify, Expressfy: Chrome extensions for Shopify dropshipping, product import from AliExpress, Alibaba, DHgate, Gearbest, Taobao and Amazon."
+      ]
+    },
+    {
+      "company": "Freelance",
+      "role": "Full Stack Web Developer",
+      "location": "",
+      "start": "2014-08",
+      "end": "2016-07",
+      "stack": [],
+      "bullets": [
+        "Built websites for private clients and small businesses, from design to launch: landing pages, corporate websites, online stores.",
+        "Delivered responsive markup from designs and PHP/MySQL backends with forms, admin panels and product catalogs.",
+        "Worked directly with clients: requirements, estimates, delivery."
+      ]
+    }
+  ],
+  "projects": [],
+  "education": [
+    {
+      "institution": "National Polytechnic University of Armenia",
+      "degree": "Bachelor, Telecommunications",
+      "start": "2010",
+      "end": "2014"
+    },
+    {
+      "institution": "Politecnico di Torino",
+      "degree": "Bachelor, Telecommunications",
+      "start": "2013",
+      "end": "2014"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Russian",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "B2"
+    }
+  ],
+  "extra": []
+}
