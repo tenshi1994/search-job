@@ -28,9 +28,9 @@ description: Найти новые подходящие вакансии на п
        --source hirify --url "..." --date_posted YYYY-MM-DD --format "remote worldwide" --salary "..." \
        --stack_match 78 --status new --notes "кратко: почему подходит / флаги"
      ```
-     Сохраняем всё, что набрало `stack_match ≥ 10` и не дубль: 50–69 → `new`, 10–49 → `skipped`
+     Сохраняем всё, что набрало `stack_match ≥ 10` и не дубль: 50–59 → `new`, 60+ → `new` + prepare-application, 10–49 → `skipped`
      с причиной в `--notes`. Всегда указывай `--url` и `--date_posted`.
-   - для `stack_match ≥ 70` создай `applications/<id>/vacancy.md`: ссылка, полный текст
+   - для `stack_match ≥ 60` создай `applications/<id>/vacancy.md`: ссылка, полный текст
      требований, разбор «требование → мой опыт», пробелы, вопросы к работодателю.
 4. Делай паузы между вакансиями, не открывай десятки вкладок.
 
