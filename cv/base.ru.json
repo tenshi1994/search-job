@@ -7,9 +7,9 @@
     "location": "Ереван, Армения · удалённо (UTC+4)",
     "email": "grisha.barseghyan@gmail.com",
     "phone": "+374 55 712369",
-    "telegram": "",
-    "linkedin": "",
-    "github": "",
+    "telegram": "@tenshiok",
+    "linkedin": "linkedin.com/in/grisha-barseghyan-3a3984147",
+    "github": "github.com/tenshi1994/code-samples",
     "website": ""
   },
   "summary": "Senior Backend-разработчик, 12 лет опыта в создании веб-платформ, CRM и API. Последние годы работал над CRM для форекс- и проп-трейдинг-компаний (десятки брокеров): платежи, KYC, интеграции. Сильные стороны: Node.js (NestJS, Express) и PHP (Laravel, Yii2); также Angular, Vue.js, React, Next.js, MetaTrader 4/5, cTrader, CentOS, code review и менторинг. Написал переиспользуемый админ-модуль на Yii2 для inline-редактирования контента. Ежедневно работаю с AI-инструментами (Cursor, Claude). Изучаю Go.",
@@ -51,7 +51,10 @@
         "Nginx",
         "AWS",
         "GitLab CI",
-        "CI/CD"
+        "CI/CD",
+        "Kafka",
+        "RabbitMQ",
+        "Kubernetes"
       ]
     },
     {
@@ -82,6 +85,7 @@
         "TypeScript",
         "Angular",
         "PHP",
+        "Vue.js",
         "Laravel",
         "MongoDB",
         "MySQL",
@@ -91,7 +95,7 @@
         "CentOS"
       ],
       "bullets": [
-        "Разрабатывал платформу второго поколения Forex / Prop Firm CRM (с 2023 года) для розничных и проп-трейдинг-брокеров (MT4, MT5, cTrader, DXtrade): админ-панель и кабинет трейдера на Angular, API на Node.js / NestJS.",
+        "Разрабатывал платформу второго поколения Forex / Prop Firm CRM (с 2023 года) для розничных и проп-трейдинг-брокеров (MT4, MT5, cTrader, DXtrade): админ-панель и кабинет трейдера на Angular, API на Node.js / NestJS. Клиенты — от брокеров с менее чем 2 000 трейдеров до 80 000+; на пике более 40 брокеров.",
         "Отвечал за серверы на CentOS и деплой; проводил code review и менторил джунов.",
         "Сделал программу лояльности: уровни трейдеров по месячному объёму торгов, баллы, кэшбэк, отчёты и email-уведомления.",
         "Реализовал бонусные механики: депозитные бонусы, refer-a-friend, JPY-бонусы, Turbo Deposit, торговые конкурсы.",
@@ -103,7 +107,7 @@
     {
       "company": "Doxx",
       "role": "Senior Full Stack Developer",
-      "location": "Ереван",
+      "location": "Подработка",
       "start": "2024-05",
       "end": "2024-12",
       "stack": [],
@@ -114,7 +118,7 @@
     {
       "company": "Diavant",
       "role": "Senior Full Stack Developer",
-      "location": "Ереван",
+      "location": "Подработка",
       "start": "2022-08",
       "end": "2022-12",
       "stack": [],
@@ -175,7 +179,7 @@
     {
       "company": "HotelInstinct",
       "role": "Full Stack Developer",
-      "location": "",
+      "location": "Подработка",
       "start": "2017-01",
       "end": "2018-02",
       "stack": [],
@@ -186,7 +190,7 @@
     {
       "company": "Tymlez",
       "role": "Full Stack Developer",
-      "location": "",
+      "location": "Подработка",
       "start": "2017-01",
       "end": "2018-02",
       "stack": [],
@@ -238,8 +242,12 @@
   ],
   "languages": [
     {
-      "name": "Русский",
+      "name": "Армянский",
       "level": "родной"
+    },
+    {
+      "name": "Русский",
+      "level": "свободно"
     },
     {
       "name": "Английский",

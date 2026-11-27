@@ -7,9 +7,9 @@
     "location": "Yerevan, Armenia · Remote (UTC+4)",
     "email": "grisha.barseghyan@gmail.com",
     "phone": "+374 55 712369",
-    "telegram": "",
-    "linkedin": "",
-    "github": "",
+    "telegram": "@tenshiok",
+    "linkedin": "linkedin.com/in/grisha-barseghyan-3a3984147",
+    "github": "github.com/tenshi1994/code-samples",
     "website": ""
   },
   "summary": "Senior Backend Developer with 12 years of experience building web platforms, CRMs and APIs. Recently worked on forex and prop-trading CRM systems used by dozens of brokers, including payment, KYC and third-party integrations. Strong in Node.js (NestJS, Express) and PHP (Laravel, Yii2), with experience in Angular, Vue.js, React, Next.js, MetaTrader 4/5 and cTrader integrations, CentOS server administration, code review and mentoring. Built a reusable Yii2 admin module for inline content editing and reused it across corporate sites and landing pages. Uses AI-assisted development tools (Cursor, Claude) daily. Currently learning Go.",
@@ -51,7 +51,10 @@
         "Nginx",
         "AWS",
         "GitLab CI",
-        "CI/CD"
+        "CI/CD",
+        "Kafka",
+        "RabbitMQ",
+        "Kubernetes"
       ]
     },
     {
@@ -82,6 +85,7 @@
         "Express",
         "TypeScript",
         "Angular",
+        "Vue.js",
         "React",
         "PHP",
         "Laravel",
@@ -96,7 +100,7 @@
         "Nginx"
       ],
       "bullets": [
-        "Developed the second-generation Forex / Prop Firm CRM platform (since 2023) for retail and prop-trading brokers (MT4, MT5, cTrader, DXtrade): Angular admin panel and trader portal, Node.js / NestJS API.",
+        "Developed the second-generation Forex / Prop Firm CRM platform (since 2023) for retail and prop-trading brokers (MT4, MT5, cTrader, DXtrade): Angular admin panel and trader portal, Node.js / NestJS API. Clients ranged from brokers with under 2,000 traders to 80,000+; 40+ brokers at peak.",
         "Maintained CentOS servers and deployments; ran code reviews and mentored junior developers.",
         "Built a loyalty program: trader tiers based on monthly trading volume, points, cashback, reports and email notifications.",
         "Delivered bonus systems: deposit bonuses, refer-a-friend, JPY bonuses, Turbo Deposit, trading contests.",
@@ -109,7 +113,7 @@
     {
       "company": "Doxx",
       "role": "Senior Full Stack Developer",
-      "location": "Yerevan",
+      "location": "Part-time project",
       "start": "2024-05",
       "end": "2024-12",
       "stack": [],
@@ -120,7 +124,7 @@
     {
       "company": "Diavant",
       "role": "Senior Full Stack Developer",
-      "location": "Yerevan",
+      "location": "Part-time project",
       "start": "2022-08",
       "end": "2022-12",
       "stack": [],
@@ -188,7 +192,7 @@
     {
       "company": "HotelInstinct",
       "role": "Full Stack Developer",
-      "location": "",
+      "location": "Part-time project",
       "start": "2017-01",
       "end": "2018-02",
       "stack": [],
@@ -199,7 +203,7 @@
     {
       "company": "Tymlez",
       "role": "Full Stack Developer",
-      "location": "",
+      "location": "Part-time project",
       "start": "2017-01",
       "end": "2018-02",
       "stack": [],
@@ -251,8 +255,12 @@
   ],
   "languages": [
     {
-      "name": "Russian",
+      "name": "Armenian",
       "level": "Native"
+    },
+    {
+      "name": "Russian",
+      "level": "Fluent"
     },
     {
       "name": "English",

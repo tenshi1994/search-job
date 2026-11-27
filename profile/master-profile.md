@@ -9,26 +9,26 @@
 
 - Имя: Grisha Barseghyan (Гриша Барсегян)
 - Локация: Ереван, Армения (часовой пояс UTC+4)
-- Гражданство / право работать: TODO
+- Гражданство / право работать: гражданин Армении, живу в Армении; спонсорство визы не требуется
 - Целевые роли: Fullstack Developer, Backend Developer (PHP/Laravel, Node.js/NestJS), Frontend Developer (Vue/React/Angular), Web Developer
 - Уровень: Senior
 - Общий опыт в коммерческой разработке: 12 лет (с августа 2014)
-- Языки: русский (родной, TODO: подтвердить), английский B2, армянский TODO
+- Языки: армянский (родной), русский (свободно, без акцента), английский B2
 
 ## Формат работы
 
 - Только удалёнка: worldwide remote или удалёнка, открытая для Армении
 - Гибрид и офис не рассматриваю
 - Постоянная занятость (full-time) или долгий контракт/B2B; разовые проекты не рассматриваю
-- Оформление: TODO (ИП / контракт / EOR / любое)
-- Зарплатные ожидания: TODO (минимум и комфорт, валюта, net/gross)
-- Когда готов выйти: TODO (последнее место закончилось в октябре 2026, вероятно, можно сразу)
+- Оформление: не определился, открыт к любому (ИП / контракт / EOR)
+- Зарплатные ожидания: минимум $3000/мес, всё выше нормально (net/gross не уточнено: спросить при необходимости)
+- Когда готов выйти: сразу
 
 ## Стек
 
 ### Основной (коммерческий опыт)
 - Backend: Node.js (NestJS, Express, Koa.js, Sequelize, Bull, PM2), PHP (Laravel, Yii2, CodeIgniter, Slim 3), REST API, Swagger
-- Frontend: TypeScript, Angular, React, Next.js, Vue.js (в навыках резюме; коммерческих проектов с Vue в опыте нет), Ionic, jQuery
+- Frontend: TypeScript, Angular, React, Next.js, Vue.js (Kenmore, 4–5 лет; конкретные задачи не уточнены, не выдумывать), Ionic, jQuery
 - БД: MySQL, PostgreSQL, MongoDB, Redis (кэш, очереди, Pub/Sub), SQL
 - Очереди и реалтайм: Bull, php-resque, Redis Pub/Sub, Socket.io
 - Инфра: Docker, Laravel Sail, Linux (CentOS), Nginx, AWS (S3), GitLab CI, CI/CD, Ansible, Grafana, Sentry
@@ -47,7 +47,9 @@
 > Агент берёт отсюда без вопросов. Новое можно дописать командой `/add-skills`
 > или вручную. Формат: `Навык — уровень (знаю / использовал / изучаю) — заметка`.
 
-- (пока пусто)
+- Kafka — знаком — разрешено заявлять (добавлено 2026-11-27)
+- RabbitMQ — знаком — разрешено заявлять (добавлено 2026-11-27)
+- Kubernetes — знаком — разрешено заявлять (добавлено 2026-11-27)
 
 ### Не указывать как навык
 - (пока пусто)
@@ -67,10 +69,10 @@
   - Массовые рассылки: фильтры по странам и языкам, очереди отправки, лимиты скорости
   - Переработка вывода средств: крупные выводы, проверки, банковские реквизиты, финансовые уведомления
   - Скрипты массового обновления счетов MT4, экспорт отчётов; ребрендинг CRM и Traders Room под клиентов
-  - Цифры (кол-во брокеров, пользователей, нагрузка): TODO, в резюме есть только «десятки брокеров» и «135 стран»
+  - Масштаб (со слов, приблизительно): на пике 40+ брокеров; у клиентов от <2000 до 80 000+ трейдеров. Работал full-time
 - Ключевые слова для ATS: Forex CRM, prop trading, MT4, MT5, cTrader, NestJS, Angular, KYC, payments, loyalty, bonus system, CentOS, code review, mentoring
 
-### Doxx — Senior Full Stack Developer (05.2024 – 12.2024)
+### Doxx — Senior Full Stack Developer, подработка параллельно с Kenmore (05.2024 – 12.2024)
 - Продукт / домен: IT-интегратор, Ереван; новый корпоративный сайт
 - Зона ответственности: сайт на Yii2-админ-модуле, написанном с нуля (inline-редактирование страниц, мультиязычный контент на JSON-конфигах: услуги, отрасли, пакеты, партнёры, формы заявок)
 - Стек: PHP 8, Yii2, MySQL, SCSS, JavaScript
@@ -96,12 +98,12 @@
 - Зона ответственности: API телеметрии (чашки, прогноз, вода, очистка, GPS, питание), дашборд, клиенты, точки продаж, заказы; уведомления через Redis Pub/Sub, Node.js, Socket.io
 - Стек: PHP, Yii2, MySQL, Redis, Node.js, Socket.io, Bootstrap, jQuery
 
-### HotelInstinct — Full Stack Developer (01.2017 – 02.2018)
+### HotelInstinct — Full Stack Developer, отдельный проект параллельно с Academy of Development (01.2017 – 02.2018)
 - Продукт / домен: облачная PMS для отелей и хостелов
 - Зона ответственности: правки и улучшения бронирования, ценообразования, рассылок; channel manager (Ostrovok, Expedia, Bronevik, AxisRooms)
 - Стек: Node.js, Express, MongoDB, Redis, Socket.io, Docker, Telegram Bot API, Mailchimp, SendPulse, Polymer
 
-### Tymlez — Full Stack Developer (01.2017 – 02.2018)
+### Tymlez — Full Stack Developer, отдельный проект параллельно с Academy of Development (01.2017 – 02.2018)
 - Продукт / домен: блокчейн-платформа для зелёной энергетики и ESG
 - Зона ответственности: плагины платформы (email/SMS-верификация, компонент Polymer TinyMCE, приложение SCUK с ролями), E2E-тесты Mocha/Chai/Nightmare
 - Стек: Node.js, Polymer, BigchainDB, GitLab CI, AWS S3
@@ -114,24 +116,24 @@
 - Сайты для частных клиентов и малого бизнеса: лендинги, корпоративные сайты, интернет-магазины; адаптивная вёрстка, PHP/MySQL бэкенды, админки, каталоги; прямое общение с клиентами
 - Стек: HTML5, CSS3, JavaScript, jQuery, Bootstrap, PHP, MySQL
 
-> Примечание: HotelInstinct, Tymlez и Academy of Development в резюме пересекаются по датам (2016–2018), Doxx пересекается с Kenmore. Даты не менять без моего подтверждения.
+> Примечание: пересечения дат объяснены: HotelInstinct и Tymlez — отдельные проекты во время работы в Academy of Development; Doxx — параллельно с Kenmore. Diavant — тоже подработка (TODO: подтвердить).
 
 ## Проекты / open source
 
-- Переиспользуемый Yii2-админ-модуль для inline-редактирования контента (использован на корпоративных сайтах и лендингах: Doxx, Diavant). Публичной ссылки нет.
-- Open source / GitHub: TODO
+- Переиспользуемый Yii2-админ-модуль для inline-редактирования контента (использован на корпоративных сайтах и лендингах: Doxx, Diavant). Код не публиковал (стесняюсь качества), помогал быстро делать side-проекты. Не ссылаться на публичный код.
+- GitHub: небольшие примеры кода, github.com/tenshi1994/code-samples
 
 ## Образование и сертификаты
 
 - National Polytechnic University of Armenia — Bachelor, Telecommunications (2010–2014)
 - Politecnico di Torino — Bachelor, Telecommunications (2013–2014)
-- Сертификаты: TODO
+- Сертификаты: нет
 
 ## Ссылки
 
 - Email: grisha.barseghyan@gmail.com
 - Телефон: +374 55 712369
-- Telegram: TODO
-- LinkedIn: TODO
-- GitHub: TODO
+- Telegram: @tenshiok
+- LinkedIn: linkedin.com/in/grisha-barseghyan-3a3984147
+- GitHub: github.com/tenshi1994/code-samples
 - Портфолио: TODO

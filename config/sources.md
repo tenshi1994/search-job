@@ -33,19 +33,19 @@ Easy Apply — только заполнение, отправка после м
 
 ### hh.ru
 Поиск: `Laravel OR NestJS OR "Node.js" OR PHP`, формат работы: удалённо,
-опыт: 3–6 лет / более 6 лет. Проверять, что берут кандидатов не из РФ.
+опыт: Проверять, что берут кандидатов не из РФ.
 
 ### Хабр Карьера
 https://career.habr.com/vacancies
 Фильтры в интерфейсе: «Можно удалённо», квалификация Middle и Senior,
 навыки PHP, Laravel, Node.js, NestJS, Vue.js, React, TypeScript.
-TODO: после первой настройки фильтров вставь сюда итоговую ссылку из адресной строки.
+Ссылка с фильтрацией: https://career.habr.com/vacancies?remote=true&s[]=2&s[]=3&s[]=82&s[]=4&type=all
 
 ### Djinni
 https://djinni.co/jobs/
 Фильтры: PHP / Node.js / Fullstack, Remote.
 Пропускать вакансии с пометкой «Only Ukraine» или без Армении в списке стран.
-TODO: вставь сюда итоговую ссылку с фильтрами.
+Ссылка с фильтрацией: https://djinni.co/jobs/?search_type=basic-search&primary_keyword=JavaScript&primary_keyword=Angular&primary_keyword=Markup&primary_keyword=React.js&primary_keyword=Svelte&primary_keyword=Vue.js&primary_keyword=Fullstack&primary_keyword=PHP&primary_keyword=Laravel&primary_keyword=Magento&primary_keyword=Symfony&primary_keyword=Yii&primary_keyword=Node.js&primary_keyword=Drupal&employment=remote
 
 ### Wellfound
 https://wellfound.com/jobs — Remote, роли Full-Stack / Backend Engineer, локация: open to Armenia / worldwide.
