@@ -1,5 +1,6 @@
 {
   "lang": "en",
+  "fileName": "Grisha_Barseghyan",
   "name": "Grisha Barseghyan",
   "title": "Senior Backend / Full Stack Developer (Node.js · NestJS · PHP · Laravel)",
   "photo": "",
@@ -35,7 +36,8 @@
         "Angular",
         "Vue.js",
         "React",
-        "Next.js"
+        "Next.js",
+        "React Native (learning)"
       ]
     },
     {
@@ -68,6 +70,7 @@
         "Code review",
         "Mentoring",
         "AI-assisted development (Cursor, Claude)",
+        "Agentic AI systems",
         "Go (learning)"
       ]
     }

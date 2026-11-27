@@ -22,7 +22,7 @@ description: Сделать CV под конкретную вакансию из
      (правило 2 в AGENTS.md) и запиши его в `vacancy.md` в раздел «Добавлено вне резюме»,
      чтобы я мог подучить. Новый язык программирования не добавляй, спроси меня;
    - выдуманные компании, даты, цифры и достижения не добавляй никогда.
-4. Собери PDF: `node cv/generate.mjs applications/<id>/cv.json`.
-5. Проверь `cv.pdf`/`cv.html`: 1–2 страницы, нет пустых секций, ключевые слова вакансии
+4. Собери PDF: `node cv/generate.mjs applications/<id>/cv.json`. Файл называется `Grisha_Barseghyan_CV.pdf` (имя берётся из `fileName` в JSON; для русской версии `Grisha_Barseghyan_CV_RU.pdf`). Не переименовывай его в `cv.pdf`.
+5. Проверь `Grisha_Barseghyan_CV.pdf`/`.html`: 1–2 страницы, нет пустых секций, ключевые слова вакансии
    встречаются. Выпиши в `vacancy.md` раздел «Покрытие ключевых слов»: что есть, чего нет.
 6. `node tracker/tracker.mjs update --id <id> --status prepared --folder applications/<id>`.

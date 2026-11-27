@@ -10,11 +10,11 @@ description: Подготовить отклик на вакансию по id �
 
 Для каждой вакансии:
 
-1. `/tailor-cv <id>`, если `cv.pdf` ещё нет.
+1. `/tailor-cv <id>`, если `Grisha_Barseghyan_CV.pdf` ещё нет.
 2. `applications/<id>/cover-letter.md` — по `profile/writing-style.md`, на языке вакансии.
 3. Открой страницу отклика в Chrome. Пройди форму:
    - заполни поля из профиля и `profile/faq-answers.md`;
-   - загрузи `applications/<id>/cv.pdf`, если форма просит файл
+   - загрузи `applications/<id>/Grisha_Barseghyan_CV.pdf`, если форма просит файл
      (если загрузка недоступна, оставь поле и напиши мне путь к файлу);
    - каждый вопрос формы и твой ответ запиши в `applications/<id>/answers.md`;
    - обязательный вопрос без контекста → не выдумывай: статус `needs_input`,

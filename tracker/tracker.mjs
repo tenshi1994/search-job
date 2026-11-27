@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Трекер откликов на CSV. Без зависимостей. Node 18+.
 //
-//   node tracker/tracker.mjs check  --company "Acme" [--url URL] [--role "..."]
+//   node tracker/tracker.mjs check  --company "Acme" [--url URL] [--role "..."] [--posted YYYY-MM-DD]
 //   node tracker/tracker.mjs add    --sheet full-time|remote --company ... --role ... [--url ...] [--field value ...]
 //   node tracker/tracker.mjs update --id ID --status applied [--date_applied today] [--field value ...]
 //   node tracker/tracker.mjs log    --id ID --channel email --direction in|out|draft --summary "..."
@@ -9,7 +9,7 @@
 //   node tracker/tracker.mjs stats
 //   node tracker/tracker.mjs blacklist --company "..." --reason "..."
 //
-// Коды выхода: 0 — ок, 1 — ошибка, 2 — дубль, 3 — компания в блэклисте.
+// Коды выхода: 0 — ок, 1 — ошибка, 2 — дубль, 3 — компания в блэклисте, 4 — вакансия старше MAX_AGE_DAYS.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,7 +17,7 @@ import { fileURLToPath } from 'node:url';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 
-const VACANCY_COLS = ['id', 'date_found', 'date_applied', 'company', 'role', 'source', 'url',
+const VACANCY_COLS = ['id', 'date_found', 'date_posted', 'date_applied', 'company', 'role', 'source', 'url',
   'format', 'salary', 'stack_match', 'status', 'folder', 'next_step', 'notes'];
 const SHEETS = {
   'full-time': { file: 'full-time.csv', cols: VACANCY_COLS },
@@ -26,6 +26,7 @@ const SHEETS = {
   'blacklist': { file: 'blacklist.csv', cols: ['company', 'reason', 'date_added'] },
 };
 const VACANCY_SHEETS = ['full-time', 'remote'];
+const MAX_AGE_DAYS = 7; // вакансии старше пропускаем (по дате публикации --posted)
 const STATUSES = ['new', 'skipped', 'needs_input', 'prepared', 'ready_for_review', 'applied',
   'replied', 'interview', 'test_task', 'offer', 'rejected', 'ghosted', 'withdrawn'];
 
@@ -115,6 +116,13 @@ function parseArgs(argv) {
   }
   return a;
 }
+function staleCheck(a) {
+  if (!a.posted) return;
+  const t = Date.parse(val(a.posted));
+  if (Number.isNaN(t)) die('--posted: формат YYYY-MM-DD');
+  const age = Math.floor((Date.now() - t) / 864e5);
+  if (age > MAX_AGE_DAYS) { console.log(`STALE: опубликована ${a.posted} (${age} дн. назад, лимит ${MAX_AGE_DAYS}) — пропустить без записи`); process.exit(4); }
+}
 const die = (msg, code = 1) => { console.error(msg); process.exit(code); };
 const allVacancies = () => VACANCY_SHEETS.flatMap(s => load(s).map(r => ({ ...r, _sheet: s })));
 
@@ -141,6 +149,7 @@ const cmds = {
     if (bl) { console.log(`BLACKLISTED: ${bl.company} — ${bl.reason}`); process.exit(3); }
     const d = findDuplicate(a);
     if (d) { console.log(`DUPLICATE: ${d.id} [${d._sheet}] ${d.company} — ${d.role} (status: ${d.status})`); process.exit(2); }
+    staleCheck(a);
     console.log('OK: новая вакансия, в блэклисте нет');
   },
 
@@ -153,6 +162,7 @@ const cmds = {
     if (bl && a.force !== 'true') { console.log(`BLACKLISTED: ${bl.company} — ${bl.reason}`); process.exit(3); }
     const d = findDuplicate(a);
     if (d && a.force !== 'true') { console.log(`DUPLICATE: ${d.id} [${d._sheet}] ${d.company} — ${d.role}`); process.exit(2); }
+    if (a.force !== 'true') staleCheck({ posted: a.date_posted });
 
     const ids = new Set(allVacancies().map(r => r.id));
     const base = `${today().replace(/-/g, '')}-${slug(normCompany(a.company) || a.company, 20)}-${slug(a.role, 28)}`;

@@ -34,8 +34,11 @@ function link(v) {
 export function render(cv, { photoSrc } = {}) {
   const t = L[cv.lang] || L.en;
   const c = cv.contacts || {};
-  const contacts = [c.location && e(c.location), ...['email', 'phone', 'telegram', 'linkedin', 'github', 'website']
-    .map(k => link(c[k]))].filter(Boolean).join('<span class="dot">·</span>');
+  // каждый контакт: неразрывный блок (телефон и ссылки не переносятся посередине), перенос только между контактами
+  const nb = s => String(s).replace(/ /g, ' ');
+  const items = [c.location && e(nb(c.location)), ...['email', 'phone', 'telegram', 'linkedin', 'github', 'website']
+    .map(k => (k === 'phone' && c[k]) ? e(nb(c[k])) : link(c[k]))].filter(Boolean);
+  const contacts = items.map(i => `<span class="ci">${i}</span>`).join('');
   const section = (title, body) => body ? `<section><h2>${title}</h2>${body}</section>` : '';
   const list = a => (a || []).filter(Boolean);
 
@@ -73,12 +76,15 @@ export function render(cv, { photoSrc } = {}) {
   * { box-sizing: border-box; }
   body { font-family: "Segoe UI", Arial, "Helvetica Neue", sans-serif; font-size: 10.5pt; line-height: 1.38; color: #1d1d1f; margin: 0; }
   .page { max-width: 180mm; margin: 0 auto; }
+  header > div { min-width: 0; }
   header { display: flex; gap: 14px; align-items: center; border-bottom: 1.5px solid #1d1d1f; padding-bottom: 8px; margin-bottom: 4px; }
   header img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
   h1 { font-size: 20pt; margin: 0; letter-spacing: -0.3px; }
   .title { font-size: 12pt; font-weight: 600; color: #3a3a3c; margin: 2px 0 4px; }
-  .contacts { font-size: 9.5pt; color: #3a3a3c; }
-  .dot { margin: 0 6px; color: #8e8e93; }
+  .contacts { font-size: 9.5pt; color: #3a3a3c; line-height: 1.5; }
+  .contacts { display: flex; flex-wrap: wrap; row-gap: 1px; }
+  .ci { white-space: nowrap; }
+  .ci:not(:last-child)::after { content: "·"; margin: 0 7px; color: #8e8e93; }
   a { color: inherit; text-decoration: none; }
   h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: 0.8px; margin: 12px 0 5px; color: #1d1d1f; border-bottom: 0.5px solid #c7c7cc; padding-bottom: 2px; }
   p { margin: 0 0 4px; }

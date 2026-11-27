@@ -9,6 +9,14 @@
 ### Hirify
 https://hirify.me
 
+Ссылка с фильтрами (без junior/trainee, без гибрида/офиса/проектов, удалёнка из Армении, роли Fullstack/Frontend/Backend/Web, без фильтра по навыкам):
+https://hirify.me/?excluded_grade=trainee,junior&excluded_work_format=hybrid,onsite&excluded_work_type=project&my_location=armenia&skills_match_type=AND&specializations=fullstack_dev,frontend_dev,backend_dev,web_dev&worldwide_remote=true
+
+Лимит просмотров за заход: 20 (стандартный, счётчик с нуля).
+
+Сортировка «newest»: идти сверху вниз и остановиться на первой вакансии старше 7 дней.
+Навыки не отфильтрованы, поэтому стек и чёрный список технологий (Java, Ruby, Kotlin, Tilda, WordPress) проверять в тексте вакансии.
+
 ### Hirehi
 https://hirehi.ru/vacancies
 
