@@ -33,7 +33,7 @@
 - Очереди и реалтайм: Bull, php-resque, Redis Pub/Sub, Socket.io
 - Инфра: Docker, Laravel Sail, Linux (CentOS), Nginx, AWS (S3), GitLab CI, CI/CD, Ansible, Grafana, Sentry
 - Тесты и качество: PHPUnit, PHPStan/Larastan, PHP CS Fixer, GrumPHP, Mocha/Chai, code review
-- Инструменты: Git, Jira, Postman
+- Инструменты: Git, Jira, Postman, PhpStorm, Slack
 - Домен: Forex/prop-trading CRM, MetaTrader 4/5, cTrader, DXtrade, платежи, KYC (SumSub), криптобиржи (Binance, Bybit, OKX), IoT-телеметрия, e-commerce, property management
 - AI-инструменты разработки: Cursor, Claude (ежедневно)
 
