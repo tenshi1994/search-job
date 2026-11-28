@@ -8,4 +8,5 @@
 
 Григорий Барсегян
 Telegram: @tenshiok
-LinkedIn: linkedin.com/in/grisha-barseghyan-3a3984147
+LinkedIn: https://linkedin.com/in/grisha-barseghyan-3a3984147
+

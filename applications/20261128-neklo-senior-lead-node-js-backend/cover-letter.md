@@ -6,6 +6,7 @@
 
 Работаю удалённо из Еревана (UTC+4), готов выйти сразу. Подскажите, пожалуйста, вилку и формат оформления. Буду рад коротко созвониться.
 
-Григорий Барсегян
+Гриша Барсегян
 Telegram: @tenshiok
-LinkedIn: linkedin.com/in/grisha-barseghyan-3a3984147
+LinkedIn: https://linkedin.com/in/grisha-barseghyan-3a3984147
+

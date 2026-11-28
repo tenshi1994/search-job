@@ -8,4 +8,5 @@ I work remotely from Yerevan (UTC+4), English B2, available immediately. Could y
 
 Grisha Barseghyan
 Telegram: @tenshiok
-LinkedIn: linkedin.com/in/grisha-barseghyan-3a3984147
+LinkedIn: https://linkedin.com/in/grisha-barseghyan-3a3984147
+
