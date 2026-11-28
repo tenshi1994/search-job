@@ -8,7 +8,7 @@
 profile/            кто я: опыт и стек, правила отклика, стиль писем, ответы для анкет
 config/sources.md   площадки и ссылки с фильтрами
 cv/                 базовые CV (en/ru) + генератор PDF
-applications/       папка на каждую вакансию: CV, сопроводительное, ответы, переписка
+applications/       папки по датам, внутри папка на каждую вакансию: CV, сопроводительное, ответы, переписка
 tracker/            CSV-трекер + скрипт + шаблон Google-таблицы
 .claude/skills/     скиллы: /setup-profile /find-jobs /tailor-cv /prepare-application /inbox /sync-sheets /hunt
 AGENTS.md           главные инструкции и жёсткие правила для агента

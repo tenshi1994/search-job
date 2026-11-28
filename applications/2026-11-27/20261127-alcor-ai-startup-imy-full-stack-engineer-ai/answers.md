@@ -4,7 +4,7 @@
 | Поле | Ответ |
 |---|---|
 | What is your full name?* | Grisha Barseghyan |
-| Resume | НЕ загружено: кнопка Browse открывает системный диалог. Файл: `applications/20261127-alcor-ai-startup-imy-full-stack-engineer-ai/Grisha_Barseghyan_CV.pdf` |
+| Resume | НЕ загружено: кнопка Browse открывает системный диалог. Файл: `applications/2026-11-27/20261127-alcor-ai-startup-imy-full-stack-engineer-ai/Grisha_Barseghyan_CV.pdf` |
 | Add cover letter | текст из `cover-letter.md` (одним абзацем) |
 | Phone number | не заполнено (необязательное) |
 | Email | grisha.barseghyan@gmail.com |

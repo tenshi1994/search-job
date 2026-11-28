@@ -5,7 +5,7 @@
 | Поле | Ответ |
 |---|---|
 | Full name | Grisha Barseghyan |
-| Resume | НЕ загружено (Browse открывает системный диалог). Файл: `applications/20261127-alcor-senior-full-stack-developer/Grisha_Barseghyan_CV.pdf` |
+| Resume | НЕ загружено (Browse открывает системный диалог). Файл: `applications/2026-11-27/20261127-alcor-senior-full-stack-developer/Grisha_Barseghyan_CV.pdf` |
 | Cover letter | текст из `cover-letter.md` одним абзацем |
 | Phone | не заполнено (необязательное) |
 | Email | grisha.barseghyan@gmail.com |

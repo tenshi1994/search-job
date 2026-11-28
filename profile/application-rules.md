@@ -36,7 +36,7 @@
 
 ## Что сохраняем
 
-- `stack_match ≥ 60` → `new`, создать `applications/<id>/vacancy.md` со ссылкой.
+- `stack_match ≥ 60` → `new`, создать `applications/<YYYY-MM-DD>/<id>/vacancy.md` со ссылкой.
 - `stack_match 10–59` и не дубль → тоже занести в трекер (50–59 `new`, 10–49 `skipped` с причиной), всегда с `--url` и `--date_posted`.
 - `stack_match < 10`, чёрный список технологий и старые вакансии → не записываем.
 - Все найденные записи попадают в Google-таблицу на лист «All found» (`/sync-sheets`).

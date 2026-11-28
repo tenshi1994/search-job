@@ -7,9 +7,9 @@ description: Сделать CV под конкретную вакансию из
 
 0. **CV не нужен**, если подача на hh.ru, Хабр Карьера или LinkedIn Easy Apply (там нельзя загрузить наш PDF) или форма не принимает файл: ничего не собирай.
    В CV и title вместо «—» используй «·».
-1. Прочитай `applications/<id>/vacancy.md` (если нет — открой url из трекера и создай его).
+1. Прочитай `applications/<YYYY-MM-DD>/<id>/vacancy.md` (если нет — открой url из трекера и создай его).
 2. Выбери базу: `cv/base.en.json` для англоязычной вакансии, `cv/base.ru.json` для русскоязычной.
-   Скопируй в `applications/<id>/cv.json`.
+   Скопируй в `applications/<YYYY-MM-DD>/<id>/cv.json`.
 3. Адаптируй **только в рамках правды** (`profile/master-profile.md`):
    - `title` — максимально близко к названию роли в вакансии, если это честно
      (например, "Senior Fullstack Developer (Laravel / Vue)");
@@ -24,7 +24,7 @@ description: Сделать CV под конкретную вакансию из
      (правило 2 в AGENTS.md) и запиши его в `vacancy.md` в раздел «Добавлено вне резюме»,
      чтобы я мог подучить. Новый язык программирования не добавляй, спроси меня;
    - выдуманные компании, даты, цифры и достижения не добавляй никогда.
-4. Собери PDF: `node cv/generate.mjs applications/<id>/cv.json`. Файл называется `Grisha_Barseghyan_CV.pdf` (имя берётся из `fileName` в JSON; для русской версии `Grisha_Barseghyan_CV_RU.pdf`). Не переименовывай его в `cv.pdf`.
+4. Собери PDF: `node cv/generate.mjs applications/<YYYY-MM-DD>/<id>/cv.json`. Файл называется `Grisha_Barseghyan_CV.pdf` (имя берётся из `fileName` в JSON; для русской версии `Grisha_Barseghyan_CV_RU.pdf`). Не переименовывай его в `cv.pdf`.
 5. Проверь `Grisha_Barseghyan_CV.pdf`/`.html`: 1–2 страницы, нет пустых секций, ключевые слова вакансии
    встречаются. Выпиши в `vacancy.md` раздел «Покрытие ключевых слов»: что есть, чего нет.
-6. `node tracker/tracker.mjs update --id <id> --status prepared --folder applications/<id>`.
+6. `node tracker/tracker.mjs update --id <id> --status prepared --folder applications/<YYYY-MM-DD>/<id>`.
