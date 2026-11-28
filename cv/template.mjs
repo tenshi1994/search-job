@@ -47,7 +47,7 @@ export function render(cv, { photoSrc } = {}) {
 
   const exp = list(cv.experience).map(x => `
     <div class="item">
-      <div class="row"><div><span class="role">${e(x.role)}</span> — <span class="org">${e(x.company)}</span>${x.location ? `<span class="muted">, ${e(x.location)}</span>` : ''}</div>
+      <div class="row"><div><span class="role">${e(x.role)}</span> · <span class="org">${e(x.company)}</span>${x.location ? `<span class="muted">, ${e(x.location)}</span>` : ''}</div>
       <div class="date">${range(x.start, x.end, t)}</div></div>
       ${list(x.bullets).length ? `<ul>${x.bullets.map(b => `<li>${e(b)}</li>`).join('')}</ul>` : ''}
       ${list(x.stack).length ? `<div class="stack"><b>${t.stack}:</b> ${x.stack.map(e).join(', ')}</div>` : ''}
@@ -55,22 +55,22 @@ export function render(cv, { photoSrc } = {}) {
 
   const projects = list(cv.projects).map(p => `
     <div class="item">
-      <div class="row"><div><span class="role">${e(p.name)}</span>${p.url ? ` — ${link(p.url)}` : ''}</div><div class="date">${range(p.start, p.end, t)}</div></div>
+      <div class="row"><div><span class="role">${e(p.name)}</span>${p.url ? ` · ${link(p.url)}` : ''}</div><div class="date">${range(p.start, p.end, t)}</div></div>
       ${p.description ? `<p>${e(p.description)}</p>` : ''}
       ${list(p.bullets).length ? `<ul>${p.bullets.map(b => `<li>${e(b)}</li>`).join('')}</ul>` : ''}
       ${list(p.stack).length ? `<div class="stack"><b>${t.stack}:</b> ${p.stack.map(e).join(', ')}</div>` : ''}
     </div>`).join('');
 
   const edu = list(cv.education).map(x => `
-    <div class="item"><div class="row"><div><span class="role">${e(x.degree)}</span> — <span class="org">${e(x.institution)}</span></div>
+    <div class="item"><div class="row"><div><span class="role">${e(x.degree)}</span> · <span class="org">${e(x.institution)}</span></div>
     <div class="date">${range(x.start, x.end, t)}</div></div></div>`).join('');
 
-  const langs = list(cv.languages).length ? `<p>${cv.languages.map(l => `${e(l.name)} — ${e(l.level)}`).join(' · ')}</p>` : '';
+  const langs = list(cv.languages).length ? `<p>${cv.languages.map(l => `${e(l.name)} · ${e(l.level)}`).join(' · ')}</p>` : '';
   const extra = list(cv.extra).length ? `<ul>${cv.extra.map(x => `<li>${e(x)}</li>`).join('')}</ul>` : '';
 
   return `<!DOCTYPE html>
 <html lang="${cv.lang || 'en'}"><head><meta charset="utf-8">
-<title>${e(cv.name)} — CV</title>
+<title>${e(cv.name)} · CV</title>
 <style>
   @page { size: A4; margin: 14mm 15mm; }
   * { box-sizing: border-box; }
