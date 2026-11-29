@@ -8,10 +8,10 @@
 | CV | `applications/2026-11-29/20261129-utorg-senior-full-stack-engineer-f/Grisha_Barseghyan_CV.pdf` |
 | Заметки | **Добавлено вне резюме: Playwright, Vitest («знаком»).** В стеке есть Java-сервисы (у меня нет Java), React не основной фронт. Форму не заполнял, отправка за мной |
 
-## Сопроводительное
-Здравствуйте! Откликаюсь на Senior Full-Stack Engineer. У меня 12 лет коммерческой разработки: TypeScript, Angular и React на фронтенде, Node.js (NestJS) и PostgreSQL на бэкенде. В Kenmore Design я делал выводные флоу для брокерских платформ, интеграцию SumSub AutoKYC, бонусные системы и интеграции (HubSpot, CampaignMonitor), а раньше интерфейсы торгового терминала для криптобирж. Ежедневно работаю с AI-инструментами (Claude, Cursor): ставлю задачу, проверяю результат и ревьюю код агента. Живу в Ереване (UTC+4), работаю удалённо, готов выйти сразу. Буду рад рассказать о себе на созвоне.
+## Сопроводительное (English)
+Hi, I am applying for the Senior Full-Stack Engineer role. I have 12 years of commercial development: TypeScript, React, Angular and Next.js on the frontend, Node.js (NestJS) and PostgreSQL on the backend. At Kenmore Design I built withdrawal flows for brokerage platforms, the SumSub AutoKYC integration, bonus systems and integrations (HubSpot, CampaignMonitor), and earlier the interfaces of a crypto exchange trading terminal. I use AI tools (Claude, Cursor) every day: I set the task, verify the result and review the agent code. I am based in Yerevan, Armenia (UTC+4), working remotely, available immediately. Happy to tell you more about my experience on a call.
 
-Гриша Барсегян · Telegram @tenshiok · http://linkedin.com/in/grisha-barseghyan-3a3984147
+Grisha Barseghyan · Telegram @tenshiok · http://linkedin.com/in/grisha-barseghyan-3a3984147
 
 ## Вопросы формы (ответы на английском, вставлять как есть)
 Ожидаемая зарплата, если спросят: от $3000/мес.
