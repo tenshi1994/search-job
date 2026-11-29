@@ -5,7 +5,7 @@
 | Вакансия | https://hirify.me/jobs/1502980-senior-fullstack-frontend-ai |
 | Подача | https://utorg.teamtailor.com/jobs/8491230-senior-full-stack-engineer-frontend-focused-ai-first (кнопка «Apply for this job») |
 | Формат | Fully remote, fulltime, вилка не указана |
-| CV | `applications/2026-11-29/20261129-utorg-senior-full-stack-engineer-f/Grisha_Barseghyan_CV_RU.pdf` |
+| CV | `applications/2026-11-29/20261129-utorg-senior-full-stack-engineer-f/Grisha_Barseghyan_CV.pdf` |
 | Заметки | **Добавлено вне резюме: Playwright, Vitest («знаком»).** В стеке есть Java-сервисы (у меня нет Java), React не основной фронт. Форму не заполнял, отправка за мной |
 
 ## Сопроводительное
