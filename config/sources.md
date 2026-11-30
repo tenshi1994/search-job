@@ -31,15 +31,8 @@ https://hirehi.ru/vacancies/php,nodejs?format=%D1%83%D0%B4%D0%B0%D0%BB%D1%91%D0%
 
 ## Крупные площадки
 
-### LinkedIn Jobs
-Поисковые запросы (по одному на заход):
-- `Laravel developer` · Remote · Worldwide
-- `Fullstack PHP Vue` · Remote
-- `NestJS developer` · Remote
-- `Senior Node.js TypeScript` · Remote
-Фильтры: Remote, Experience level: Mid-Senior, Date posted: Past week.
-Easy Apply — только заполнение, отправка после моего «да».
-⚠️ LinkedIn строго относится к автоматизации: минимальный темп.
+### LinkedIn Jobs: НЕ обходить
+Убрано пользователем 2026-11-30: на LinkedIn нельзя поставить глобальные фильтры (поиск залипает на локации Армения и фильтре по зарплате), выдача пустая. Не парсить. Вакансии и посты оттуда приносит пользователь сам, я готовлю сообщение/ответы.
 
 ### hh.ru
 Поиск: `Laravel OR NestJS OR "Node.js" OR PHP`, формат работы: удалённо,
