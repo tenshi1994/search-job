@@ -15,3 +15,24 @@ Grisha Barseghyan · Telegram @tenshiok · http://linkedin.com/in/grisha-barsegh
 
 ## Ответы
 Ожидаемая зарплата (если спросят): от $3000/мес. Готов выйти сразу. Ереван, Армения (UTC+4).
+
+## Вопросы у них:
+1.Tell us about a time you influenced the direction of a product or feature. *
+2. Describe a technical decision you made that balanced trade-offs between speed and quality. *
+3. What’s something non-obvious you’ve done that improved how your team worked or delivered software? *
+4. What is your annual compensation expectation in EUR?*
+
+## Ответы на вопросы формы (черновик, проверь п. 1 и 3: формулировки опираются на факты профиля, мотивы решений мои)
+
+**1. Tell us about a time you influenced the direction of a product or feature.**
+At Kenmore I worked on the withdrawal flow of our forex CRM, which brokers used for payouts to traders. The rework had to cover large withdrawals, verification checks, bank details and financial notifications. I pushed for building the checks and notifications into the flow itself instead of leaving them as manual follow-up work for support, and the feature shipped that way. It made payouts more predictable for brokers and removed a class of manual cases.
+
+**2. Describe a technical decision you made that balanced trade-offs between speed and quality.**
+For several corporate sites and landing pages I built a reusable Yii2 admin module for inline content editing, with multilingual content stored in JSON configs. The trade-off was a slower first site, because I built a generic module instead of a one-off admin, but every next site was much faster. I kept it as an internal tool and did not polish it for publishing, because the value was in reuse, not in a public library.
+
+**3. What's something non-obvious you've done that improved how your team worked or delivered software?**
+Besides regular features, I wrote scripts for bulk updates of MT4 accounts and for report exports, so those repeated operations stopped being manual work. I also did code reviews and mentored junior developers, and I handled environments and releases on our CentOS servers, which kept deployments predictable.
+
+**4. What is your annual compensation expectation in EUR?**
+About 34,000 EUR per year (roughly 3,000 USD per month), open to discussion.
+
