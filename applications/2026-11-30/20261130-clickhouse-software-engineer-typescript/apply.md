@@ -21,4 +21,4 @@ Grisha Barseghyan · Telegram @tenshiok · http://linkedin.com/in/grisha-barsegh
 1. Нужно сделать сопроводительное письмо как отдельный файл.
 
 ### Сопроводительное отдельным файлом (готово)
-`cover-letter.md` (текст) и `Grisha_Barseghyan_Cover_Letter.pdf` в этой же папке: загружай PDF в поле Cover Letter. Опыта billing/metering не заявлял, только платежи, выводы, бонусы и интеграции из профиля.
+`cover-letter.txt` (текст) и `Grisha_Barseghyan_Cover_Letter.pdf` в этой же папке: загружай PDF в поле Cover Letter. Опыта billing/metering не заявлял, только платежи, выводы, бонусы и интеграции из профиля.
