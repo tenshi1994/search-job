@@ -11,3 +11,15 @@
 
 ## Пробелы
 Не подтверждена возможность работы из Армении. Опыт логирования, метрик и алертинга в вакансии указан как must-have, в профиле Grafana и Sentry есть.
+
+## ATS-ключевые слова
+- Node.js, Nodejs
+- PostgreSQL, Postgres
+- SQL
+- Sentry
+- Grafana
+- Code review
+- Mentoring
+
+## Покрытие ключевых слов
+Итог ATS-проверки (порог 90%): 100% (14/14), PASS. English указан в разделе Languages.

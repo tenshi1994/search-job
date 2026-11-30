@@ -115,7 +115,13 @@
       "location": "Подработка",
       "start": "2024-05",
       "end": "2024-12",
-      "stack": [],
+      "stack": [
+        "PHP 8",
+        "Yii2",
+        "MySQL",
+        "SCSS",
+        "JavaScript"
+      ],
       "bullets": [
         "Сделал новый корпоративный сайт IT-интегратора на админ-модуле Yii2, который написал с нуля: inline-редактирование страниц и мультиязычный контент на JSON-конфигах (услуги, отрасли, пакеты, партнёры, формы заявок)."
       ]
@@ -126,7 +132,14 @@
       "location": "Подработка",
       "start": "2022-08",
       "end": "2022-12",
-      "stack": [],
+      "stack": [
+        "PHP 8",
+        "Yii2",
+        "MySQL",
+        "JavaScript",
+        "CKEditor 5",
+        "SCSS"
+      ],
       "bullets": [
         "Сделал с нуля сайт поставщика медицинского оборудования на админ-модуле Yii2 собственной разработки (inline-редактирование, мультиязычность, JSON-конфиги), а также каталог товаров и конфигуратор оборудования."
       ]
@@ -175,7 +188,16 @@
       "location": "IoT-стартап, Афины",
       "start": "2018-02",
       "end": "2018-12",
-      "stack": [],
+      "stack": [
+        "PHP",
+        "Yii2",
+        "MySQL",
+        "Redis",
+        "Node.js",
+        "Socket.io",
+        "Bootstrap",
+        "jQuery"
+      ],
       "bullets": [
         "Сделал API телеметрии для IoT-модулей кофемашин (чашки в день и месяц, прогноз на месяц, расход воды, очистка, GPS, статус питания).",
         "Сделал дашборд, клиентов, точки продаж и заказы; уведомления в реальном времени через Redis Pub/Sub, Node.js и Socket.io."
@@ -187,7 +209,18 @@
       "location": "Подработка",
       "start": "2017-01",
       "end": "2018-02",
-      "stack": [],
+      "stack": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Redis",
+        "Socket.io",
+        "Docker",
+        "Telegram Bot API",
+        "Mailchimp",
+        "SendPulse",
+        "Polymer"
+      ],
       "bullets": [
         "Дорабатывал сервисы бронирования, ценообразования и рассылок облачной системы управления отелями и хостелами; channel manager для Ostrovok, Expedia, Bronevik, AxisRooms."
       ]
@@ -198,7 +231,15 @@
       "location": "Подработка",
       "start": "2017-01",
       "end": "2018-02",
-      "stack": [],
+      "stack": [
+        "Node.js",
+        "Polymer",
+        "BigchainDB",
+        "GitLab CI",
+        "AWS S3",
+        "Mocha",
+        "Chai"
+      ],
       "bullets": [
         "Сделал плагины для блокчейн-платформы зелёной энергетики и ESG: сервис email- и SMS-верификации пользователей, компонент редактора Polymer TinyMCE, приложение SCUK с ролями.",
         "E2E-тесты на Mocha, Chai и Nightmare."
@@ -210,7 +251,17 @@
       "location": "Ереван",
       "start": "2016-09",
       "end": "2018-02",
-      "stack": [],
+      "stack": [
+        "PHP",
+        "Smarty",
+        "MySQL",
+        "jQuery",
+        "AngularJS",
+        "JavaScript",
+        "Chrome Extensions API",
+        "Gulp",
+        "SASS"
+      ],
       "bullets": [
         "FalconSender (email-маркетинг): редактор и превью шаблонов, кампании, подписчики, правки API и AJAX, SEO, аналитика, reCAPTCHA (около 30 задач).",
         "Importify, Zonify, Expressfy: расширения Chrome для дропшиппинга на Shopify, импорт товаров с AliExpress, Alibaba, DHgate, Gearbest, Taobao и Amazon."
@@ -222,7 +273,15 @@
       "location": "",
       "start": "2014-08",
       "end": "2016-07",
-      "stack": [],
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "jQuery",
+        "Bootstrap",
+        "PHP",
+        "MySQL"
+      ],
       "bullets": [
         "Делал сайты для частных клиентов и малого бизнеса от дизайна до запуска: лендинги, корпоративные сайты, интернет-магазины.",
         "Верстал адаптивные страницы по макетам, писал бэкенды на PHP и MySQL с формами, админками и каталогами товаров.",

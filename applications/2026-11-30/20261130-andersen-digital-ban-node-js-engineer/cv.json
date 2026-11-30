@@ -13,7 +13,7 @@
     "github": "github.com/tenshi1994/code-samples",
     "website": ""
   },
-  "summary": "Senior Backend / Full Stack Developer with 12 years of experience, Node.js (NestJS, Express) and PHP (Laravel). Built and maintained the API of a forex CRM used by 40+ brokers: payments and withdrawals with checks, KYC (SumSub), third-party integrations, queues on Bull and Redis, CentOS deployments, GitLab CI/CD, production incident handling. Works with PostgreSQL, MySQL, MongoDB, Docker and AWS, does code review and mentors junior developers. Uses Cursor and Claude daily.",
+  "summary": "Senior Backend / Full Stack Developer with 12 years of experience, Node.js (NestJS, Express) and PHP (Laravel). Built and maintained the API of a forex CRM used by 40+ brokers: payments and withdrawals with checks, KYC (SumSub), third-party integrations, queues on Bull and Redis, CentOS deployments, GitLab CI/CD, production incident handling with monitoring (Grafana, Sentry). Strong SQL (PostgreSQL, MySQL), plus MongoDB, Docker and AWS. Does code review and mentoring of junior developers. Uses Cursor and Claude daily.",
   "skills": [
     {
       "group": "Backend",
@@ -25,8 +25,6 @@
         "Laravel",
         "Yii2",
         "Symfony",
-        "Doctrine",
-        "CodeIgniter",
         "REST API design",
         "Swagger"
       ]
@@ -38,8 +36,7 @@
         "Angular",
         "Vue.js",
         "React",
-        "Next.js",
-        "React Native (learning)"
+        "Next.js"
       ]
     },
     {
@@ -65,15 +62,13 @@
       "group": "Tools & Practices",
       "items": [
         "Git",
-        "Jira",
-        "Postman",
         "Grafana",
+        "Sentry",
         "PHPUnit",
         "Code review",
         "Mentoring",
         "AI-assisted development (Cursor, Claude)",
-        "Agentic AI systems",
-        "Go (learning)"
+        "Agentic AI systems"
       ]
     }
   ],
@@ -106,13 +101,10 @@
       ],
       "bullets": [
         "Developed the second-generation Forex / Prop Firm CRM platform (since 2023) for retail and prop-trading brokers (MT4, MT5, cTrader, DXtrade): Angular admin panel and trader portal, Node.js / NestJS API. Clients ranged from brokers with under 2,000 traders to 80,000+; 40+ brokers at peak.",
-        "Maintained CentOS servers and deployments; ran code reviews and mentored junior developers.",
+        "Maintained CentOS servers and deployments, monitored production with Grafana and Sentry; ran code reviews and mentoring of junior developers; wrote SQL queries and reports on MySQL.",
         "Built a loyalty program: trader tiers based on monthly trading volume, points, cashback, reports and email notifications.",
-        "Delivered bonus systems: deposit bonuses, refer-a-friend, JPY bonuses, Turbo Deposit, trading contests.",
         "Integrated automated client verification (SumSub AutoKYC), CampaignMonitor and HubSpot.",
-        "Built mass-mailing tools with country and language filters, send queues and rate limits.",
-        "Reworked withdrawal flows: large-withdrawal process, checks, bank details, finance notifications.",
-        "Wrote MT4 bulk account update scripts and report exports; rebranded the CRM and Traders Room for clients."
+        "Reworked withdrawal flows: large-withdrawal process, checks, bank details, finance notifications."
       ]
     },
     {
@@ -121,7 +113,13 @@
       "location": "Part-time project",
       "start": "2024-05",
       "end": "2024-12",
-      "stack": [],
+      "stack": [
+        "PHP 8",
+        "Yii2",
+        "MySQL",
+        "SCSS",
+        "JavaScript"
+      ],
       "bullets": [
         "Built a new corporate website for an IT systems integrator on a Yii2 admin module I wrote from scratch: inline page editing and multilingual content driven by JSON configs (services, industries, bundles, partners, lead forms)."
       ]
@@ -132,7 +130,14 @@
       "location": "Part-time project",
       "start": "2022-08",
       "end": "2022-12",
-      "stack": [],
+      "stack": [
+        "PHP 8",
+        "Yii2",
+        "MySQL",
+        "JavaScript",
+        "CKEditor 5",
+        "SCSS"
+      ],
       "bullets": [
         "Built the website of a medical equipment supplier from scratch on a Yii2 admin module I wrote (inline page editing, multilingual content, JSON configs), plus a product catalog and an equipment configurator."
       ]
@@ -151,7 +156,8 @@
         "Docker",
         "Laravel Sail",
         "Sanctum",
-        "Spatie Permission"
+        "Spatie Permission",
+        "Sentry"
       ],
       "bullets": [
         "Built the backend of Aduna, a B2B SaaS platform that aggregates school data into analytics and predictive models, on Laravel 8 / PHP 8 with a modular architecture: schools, report dashboards and widgets, comments, notifications, permissions, file storage.",
@@ -177,9 +183,7 @@
       ],
       "bullets": [
         "Built the trading bots section of a cloud trading terminal for crypto exchanges (Binance, Bybit, OKX and others): bot list, create and edit, balance and profit, Top Bots, smart strategies, calculator and statistics.",
-        "Implemented signals and auto-follow, Bybit orders, inverse futures templates, chart history intervals.",
-        "Added the Cardex payment method, payment popup, promo code and discount system.",
-        "Built admin panel sections (bots, subscriptions, PRO accounts, partners, promo codes); delivered mobile adaptation and localizations (EN, RU, ES, JP, KR)."
+        "Implemented signals and auto-follow, Bybit orders, Cardex payment method, promo codes; built admin panel sections and localizations (EN, RU, ES, JP, KR)."
       ]
     },
     {
@@ -188,7 +192,16 @@
       "location": "Athens-based IoT startup",
       "start": "2018-02",
       "end": "2018-12",
-      "stack": [],
+      "stack": [
+        "PHP",
+        "Yii2",
+        "MySQL",
+        "Redis",
+        "Node.js",
+        "Socket.io",
+        "Bootstrap",
+        "jQuery"
+      ],
       "bullets": [
         "Built the telemetry API for coffee machine IoT modules (cups per day and month, monthly forecast, water use, cleaning, GPS, power status).",
         "Built the dashboard, customers, points of sale and orders; real-time notifications via Redis Pub/Sub, Node.js and Socket.io."
@@ -200,9 +213,20 @@
       "location": "Part-time project",
       "start": "2017-01",
       "end": "2018-02",
-      "stack": [],
+      "stack": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Redis",
+        "Socket.io",
+        "Docker",
+        "Telegram Bot API",
+        "Mailchimp",
+        "SendPulse",
+        "Polymer"
+      ],
       "bullets": [
-        "Improved booking, pricing and mailing services of a cloud property management system for hotels and hostels; worked on the channel manager for Ostrovok, Expedia, Bronevik, AxisRooms."
+        "Improved booking, pricing and mailing services of a cloud property management system for hotels; worked on the channel manager (Expedia, Ostrovok and others)."
       ]
     },
     {
@@ -211,10 +235,17 @@
       "location": "Part-time project",
       "start": "2017-01",
       "end": "2018-02",
-      "stack": [],
+      "stack": [
+        "Node.js",
+        "Polymer",
+        "BigchainDB",
+        "GitLab CI",
+        "AWS S3",
+        "Mocha",
+        "Chai"
+      ],
       "bullets": [
-        "Built plugins for a blockchain platform for green energy and ESG: email and SMS user verification service, Polymer TinyMCE editor component, SCUK app with roles.",
-        "Wrote E2E tests with Mocha, Chai and Nightmare."
+        "Built plugins for a blockchain platform for green energy and ESG: email and SMS verification service, Polymer editor component; wrote E2E tests with Mocha and Chai."
       ]
     },
     {
@@ -223,10 +254,19 @@
       "location": "Yerevan",
       "start": "2016-09",
       "end": "2018-02",
-      "stack": [],
+      "stack": [
+        "PHP",
+        "Smarty",
+        "MySQL",
+        "jQuery",
+        "AngularJS",
+        "JavaScript",
+        "Chrome Extensions API",
+        "Gulp",
+        "SASS"
+      ],
       "bullets": [
-        "FalconSender (email marketing service): template editor and preview, campaigns and test emails, subscriber management, API and AJAX fixes, SEO, analytics, reCAPTCHA (about 30 tasks).",
-        "Importify, Zonify, Expressfy: Chrome extensions for Shopify dropshipping, product import from AliExpress, Alibaba, DHgate, Gearbest, Taobao and Amazon."
+        "FalconSender (email marketing service): template editor, campaigns, subscribers, API, SEO, analytics (about 30 tasks); Chrome extensions for Shopify dropshipping with product import from AliExpress, Amazon and others."
       ]
     },
     {
@@ -235,11 +275,17 @@
       "location": "",
       "start": "2014-08",
       "end": "2016-07",
-      "stack": [],
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "jQuery",
+        "Bootstrap",
+        "PHP",
+        "MySQL"
+      ],
       "bullets": [
-        "Built websites for private clients and small businesses, from design to launch: landing pages, corporate websites, online stores.",
-        "Delivered responsive markup from designs and PHP/MySQL backends with forms, admin panels and product catalogs.",
-        "Worked directly with clients: requirements, estimates, delivery."
+        "Built websites for private clients and small businesses: landing pages, corporate sites, online stores, PHP/MySQL backends and admin panels; worked directly with clients."
       ]
     }
   ],

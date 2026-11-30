@@ -121,7 +121,13 @@
       "location": "Part-time project",
       "start": "2024-05",
       "end": "2024-12",
-      "stack": [],
+      "stack": [
+        "PHP 8",
+        "Yii2",
+        "MySQL",
+        "SCSS",
+        "JavaScript"
+      ],
       "bullets": [
         "Built a new corporate website for an IT systems integrator on a Yii2 admin module I wrote from scratch: inline page editing and multilingual content driven by JSON configs (services, industries, bundles, partners, lead forms)."
       ]
@@ -132,7 +138,14 @@
       "location": "Part-time project",
       "start": "2022-08",
       "end": "2022-12",
-      "stack": [],
+      "stack": [
+        "PHP 8",
+        "Yii2",
+        "MySQL",
+        "JavaScript",
+        "CKEditor 5",
+        "SCSS"
+      ],
       "bullets": [
         "Built the website of a medical equipment supplier from scratch on a Yii2 admin module I wrote (inline page editing, multilingual content, JSON configs), plus a product catalog and an equipment configurator."
       ]
@@ -188,7 +201,16 @@
       "location": "Athens-based IoT startup",
       "start": "2018-02",
       "end": "2018-12",
-      "stack": [],
+      "stack": [
+        "PHP",
+        "Yii2",
+        "MySQL",
+        "Redis",
+        "Node.js",
+        "Socket.io",
+        "Bootstrap",
+        "jQuery"
+      ],
       "bullets": [
         "Built the telemetry API for coffee machine IoT modules (cups per day and month, monthly forecast, water use, cleaning, GPS, power status).",
         "Built the dashboard, customers, points of sale and orders; real-time notifications via Redis Pub/Sub, Node.js and Socket.io."
@@ -200,7 +222,18 @@
       "location": "Part-time project",
       "start": "2017-01",
       "end": "2018-02",
-      "stack": [],
+      "stack": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Redis",
+        "Socket.io",
+        "Docker",
+        "Telegram Bot API",
+        "Mailchimp",
+        "SendPulse",
+        "Polymer"
+      ],
       "bullets": [
         "Improved booking, pricing and mailing services of a cloud property management system for hotels and hostels; worked on the channel manager for Ostrovok, Expedia, Bronevik, AxisRooms."
       ]
@@ -211,7 +244,15 @@
       "location": "Part-time project",
       "start": "2017-01",
       "end": "2018-02",
-      "stack": [],
+      "stack": [
+        "Node.js",
+        "Polymer",
+        "BigchainDB",
+        "GitLab CI",
+        "AWS S3",
+        "Mocha",
+        "Chai"
+      ],
       "bullets": [
         "Built plugins for a blockchain platform for green energy and ESG: email and SMS user verification service, Polymer TinyMCE editor component, SCUK app with roles.",
         "Wrote E2E tests with Mocha, Chai and Nightmare."
@@ -223,7 +264,17 @@
       "location": "Yerevan",
       "start": "2016-09",
       "end": "2018-02",
-      "stack": [],
+      "stack": [
+        "PHP",
+        "Smarty",
+        "MySQL",
+        "jQuery",
+        "AngularJS",
+        "JavaScript",
+        "Chrome Extensions API",
+        "Gulp",
+        "SASS"
+      ],
       "bullets": [
         "FalconSender (email marketing service): template editor and preview, campaigns and test emails, subscriber management, API and AJAX fixes, SEO, analytics, reCAPTCHA (about 30 tasks).",
         "Importify, Zonify, Expressfy: Chrome extensions for Shopify dropshipping, product import from AliExpress, Alibaba, DHgate, Gearbest, Taobao and Amazon."
@@ -235,7 +286,15 @@
       "location": "",
       "start": "2014-08",
       "end": "2016-07",
-      "stack": [],
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "jQuery",
+        "Bootstrap",
+        "PHP",
+        "MySQL"
+      ],
       "bullets": [
         "Built websites for private clients and small businesses, from design to launch: landing pages, corporate websites, online stores.",
         "Delivered responsive markup from designs and PHP/MySQL backends with forms, admin panels and product catalogs.",
