@@ -9,7 +9,8 @@ description: Полный цикл поиска работы за один за�
 разбирает пользователь сам. `/inbox` в `/hunt` не вызывать.
 
 1. **Обход площадок по одной** из `config/sources.md`, по порядку, без пропусков
-   (Hirify, Hirehi/HireHi, LinkedIn, hh.ru, Хабр Карьера, Djinni, Wellfound и всё, что добавлено позже).
+   (Hirify, Hirehi/HireHi, hh.ru, Хабр Карьера, Djinni, Wellfound и всё, что добавлено позже; **LinkedIn не обходить**, см. config/sources.md).
+   **Hirify и HireHi: скролль ленту до конца 7-дневного окна** и сверяй id с трекером, а не по ощущению (см. config/sources.md).
    На каждой смотри последние ~20 вакансий (лимит из `config/sources.md` и AGENTS.md, правило 7).
    Работай по правилам `/find-jobs`: `check` перед `add`, фильтры, `stack_match`, `vacancy.md`.
    Если нужен вход или капча — пропусти площадку, запиши в отчёт и иди дальше.

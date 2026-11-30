@@ -35,3 +35,6 @@ Success meant brokers could configure their own rules and run campaigns without 
 
 **4. Have you used ElevenLabs?**
 **TODO, нужен твой ответ.** В профиле нет данных, пользовался ли ты ElevenLabs. Не выдумываю. Если пользовался, напиши что делал (1-2 предложения), я допишу. Если нет, честный вариант: "I haven't built with ElevenLabs yet, but I use AI tools daily and I'm keen to explore the API, starting with a small voice project." Поле, скорее всего, обязательное, пока не ответишь, статус needs_input.
+
+### Итог
+Вопрос 4: пользователь ответил, что ElevenLabs не использовал. Отклик отправлен 2026-11-30.
