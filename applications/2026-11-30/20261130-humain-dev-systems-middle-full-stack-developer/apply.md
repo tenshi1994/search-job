@@ -38,3 +38,6 @@
 Գրիշա Բարսեղյան
 Telegram՝ @tenshiok
 LinkedIn՝ http://linkedin.com/in/grisha-barseghyan-3a3984147
+
+## Follow up
+Ссылка на отправленную анкету (статус): https://app.formulatiq.com/f/MYdLD9Du/view/8561254865402360
