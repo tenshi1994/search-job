@@ -80,3 +80,9 @@ Cookie-баннер: «Decline all». Старые вакансии («Xd left»
 ## Добавить свою площадку
 
 Добавь раздел с названием, ссылкой с фильтрами и особенностями (что проверять).
+
+### Mellow Radar (radar.mellow.io) и Telegram @allgigs
+Добавлено 2026-12-01. Аккаунт на Radar создан пользователем, вход держит он (Chrome). Radar собирает вакансии и посты из LinkedIn, X и других мест, среди них есть и full-time, не только подработки.
+- Radar: https://radar.mellow.io/private/suggested (после входа; «Search for new projects», лимит 10 поисков в неделю). Читать карточки, отбирать по правилам (remote, не только США, наш стек). «View original ↗» открывает оригинал (LinkedIn, X, сайт компании).
+- @allgigs в Telegram Web (https://web.telegram.org/a/#-1001964722689): ежедневная подборка заказов; ссылка в посте открывается через попап «Open Link» → Open и ведёт на aiscout.mellow.io с формой Apply.
+- Автоотклик разрешён только на формах Mellow (AI Scout). Письма рекрутерам и сообщения в LinkedIn/X готовятся и ждут моего «да».

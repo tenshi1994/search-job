@@ -18,7 +18,7 @@ description: Разобрать входящие от работодателей
 2. Запиши в историю:
    `node tracker/tracker.mjs log --id <id> --channel telegram --direction in --summary "..."`
 3. Обнови статус: `replied`, `interview`, `test_task`, `offer`, `rejected`.
-4. Подготовь черновик ответа по `profile/writing-style.md` в `applications/<YYYY-MM-DD>/<id>/apply.md`.
+4. Подготовь черновик ответа по `profile/writing-style.md` в `applications/<YYYY-MM-DD>/run-<N>/<id>/apply.md`.
    - AI-рекрутер/бот с типовыми вопросами (стек, опыт, зарплата, сроки) → черновик из профиля;
    - вопрос без ответа в профиле → пометь «нужен твой ответ»;
    - приглашение на созвон → предложи 2–3 слота в UTC+4 и уточни их часовой пояс.
