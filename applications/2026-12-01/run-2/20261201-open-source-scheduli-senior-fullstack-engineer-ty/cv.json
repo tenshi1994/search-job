@@ -80,7 +80,10 @@
         "AI-assisted development (Cursor, Claude)",
         "Agentic AI systems",
         "Go (learning)",
-        "System design"
+        "System design",
+        "SOLID",
+        "DRY",
+        "Clean code"
       ]
     }
   ],

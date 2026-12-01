@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Гриша Барсегян · CV</title>
+<style>
+  @page { size: A4; margin: 14mm 15mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, "Helvetica Neue", sans-serif; font-size: 10.5pt; line-height: 1.38; color: #1d1d1f; margin: 0; }
+  .page { max-width: 180mm; margin: 0 auto; }
+  header > div { min-width: 0; }
+  header { display: flex; gap: 14px; align-items: center; border-bottom: 1.5px solid #1d1d1f; padding-bottom: 8px; margin-bottom: 4px; }
+  header img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+  h1 { font-size: 20pt; margin: 0; letter-spacing: -0.3px; }
+  .title { font-size: 12pt; font-weight: 600; color: #3a3a3c; margin: 2px 0 4px; }
+  .contacts { font-size: 9.5pt; color: #3a3a3c; line-height: 1.5; }
+  .contacts { display: flex; flex-wrap: wrap; row-gap: 1px; }
+  .ci { white-space: nowrap; }
+  .ci:not(:last-child)::after { content: "·"; margin: 0 7px; color: #8e8e93; }
+  a { color: inherit; text-decoration: none; }
+  h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: 0.8px; margin: 12px 0 5px; color: #1d1d1f; border-bottom: 0.5px solid #c7c7cc; padding-bottom: 2px; }
+  p { margin: 0 0 4px; }
+  ul { margin: 3px 0 0; padding-left: 16px; }
+  li { margin: 1px 0; }
+  ul.skills { list-style: none; padding: 0; }
+  .item { margin-bottom: 8px; break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+  .role { font-weight: 700; }
+  .org { font-weight: 600; }
+  .muted { color: #636366; }
+  .date { color: #636366; font-size: 9.5pt; white-space: nowrap; }
+  .stack { font-size: 9.5pt; color: #3a3a3c; margin-top: 2px; }
+</style></head>
+<body><div class="page">
+<header>
+  
+  <div><h1>Гриша Барсегян</h1><div class="title">Senior Frontend-разработчик (React · TypeScript)</div><div class="contacts"><span class="ci">Ереван, Армения · удалённо (UTC+4)</span><span class="ci"><a href="mailto:grisha.barseghyan@gmail.com">grisha.barseghyan@gmail.com</a></span><span class="ci">+374 55 712369</span><span class="ci"><a href="https://t.me/tenshiok">@tenshiok</a></span><span class="ci"><a href="https://linkedin.com/in/grisha-barseghyan-3a3984147">linkedin.com/in/grisha-barseghyan-3a3984147</a></span><span class="ci"><a href="https://github.com/tenshi1994/code-samples">github.com/tenshi1994/code-samples</a></span></div></div>
+</header>
+<section><h2>О себе</h2><p>Senior Full Stack-разработчик, 12 лет опыта, на фронтенде работаю с React, TypeScript, Next.js, Angular и Vue.js. Делал SPA-интерфейсы (админ-панель и кабинет трейдера для CRM с 40+ брокерами), интерфейсы с обновлениями в реальном времени (WebSocket / Socket.io), интеграцию внешних REST API, модульную архитектуру и unit-тесты. Знаком с Vite, Webpack, Redux, Jest. Ежедневно работаю с AI-инструментами (Cursor, Claude).</p></section>
+<section><h2>Навыки</h2><ul class="skills"><li><b>Backend:</b> Node.js, NestJS, Express, PHP, Laravel, Yii2, Symfony, Doctrine, CodeIgniter, проектирование REST API, Swagger</li><li><b>Frontend:</b> TypeScript, React, React Native (learning), Next.js, Redux, Redux Toolkit, Vite, Webpack, WebSocket, Jest, Vue.js, Angular, JavaScript, SPA</li><li><b>Данные и инфраструктура:</b> SQL, MySQL, PostgreSQL, MongoDB, Redis, Docker, Linux (CentOS), Nginx, AWS, GitLab CI, CI/CD, Kafka, RabbitMQ, Kubernetes</li><li><b>Инструменты и практики:</b> Jest, Git, Jira, Postman, Grafana, PHPUnit, code review, менторинг, AI-assisted development (Cursor, Claude), Agentic AI systems, Go (learning), Unit-тестирование</li></ul></section>
+<section><h2>Опыт работы</h2>
+    <div class="item">
+      <div class="row"><div><span class="role">Senior Full Stack Developer</span> · <span class="org">Kenmore Design</span><span class="muted">, удалённо</span></div>
+      <div class="date">конец 2020 – окт 2026</div></div>
+      <ul><li>Разрабатывал платформу второго поколения Forex / Prop Firm CRM (с 2023 года) для розничных и проп-трейдинг-брокеров (MT4, MT5, cTrader, DXtrade): админ-панель и кабинет трейдера на Angular, API на Node.js / NestJS. Клиенты: от брокеров с менее чем 2 000 трейдеров до 80 000+; на пике более 40 брокеров.</li><li>Отвечал за серверы на CentOS и деплой; проводил code review и менторил джунов.</li><li>Сделал программу лояльности: уровни трейдеров по месячному объёму торгов, баллы, кэшбэк, отчёты и email-уведомления.</li><li>Реализовал бонусные механики: депозитные бонусы, refer-a-friend, JPY-бонусы, Turbo Deposit, торговые конкурсы.</li><li>Интегрировал SumSub AutoKYC, CampaignMonitor и HubSpot; сделал инструменты массовых рассылок с фильтрами по странам и языкам, очередями и лимитами скорости.</li><li>Переработал процессы вывода средств: обработка крупных выводов, проверки, банковские реквизиты, уведомления финансового отдела.</li><li>Написал скрипты массового обновления счетов MT4 и выгрузки отчётов; ребрендировал CRM и Traders Room под клиентов.</li></ul>
+      <div class="stack"><b>Стек:</b> Node.js, NestJS, TypeScript, Angular, PHP, Vue.js, Laravel, MongoDB, MySQL, Redis, MetaTrader 4/5, cTrader, CentOS</div>
+    </div>
+    <div class="item">
+      <div class="row"><div><span class="role">Senior Full Stack Developer</span> · <span class="org">Doxx</span><span class="muted">, Подработка</span></div>
+      <div class="date">май 2024 – дек 2024</div></div>
+      <ul><li>Сделал новый корпоративный сайт IT-интегратора на админ-модуле Yii2, который написал с нуля: inline-редактирование страниц и мультиязычный контент на JSON-конфигах (услуги, отрасли, пакеты, партнёры, формы заявок).</li></ul>
+      <div class="stack"><b>Стек:</b> PHP 8, Yii2, MySQL, SCSS, JavaScript</div>
+    </div>
+    <div class="item">
+      <div class="row"><div><span class="role">Senior Full Stack Developer</span> · <span class="org">Diavant</span><span class="muted">, Подработка</span></div>
+      <div class="date">авг 2022 – дек 2022</div></div>
+      <ul><li>Сделал с нуля сайт поставщика медицинского оборудования на админ-модуле Yii2 собственной разработки (inline-редактирование, мультиязычность, JSON-конфиги), а также каталог товаров и конфигуратор оборудования.</li></ul>
+      <div class="stack"><b>Стек:</b> PHP 8, Yii2, MySQL, JavaScript, CKEditor 5, SCSS</div>
+    </div>
+    <div class="item">
+      <div class="row"><div><span class="role">Senior Full Stack Developer</span> · <span class="org">Lovata (проект Aduna)</span><span class="muted">, удалённо</span></div>
+      <div class="date">2020</div></div>
+      <ul><li>Написал бэкенд Aduna, B2B SaaS-платформы, которая собирает данные школ в аналитику и прогнозные модели, на Laravel 8 / PHP 8 с модульной архитектурой: школы, дашборды и виджеты отчётов, комментарии, уведомления, права доступа, файловое хранилище.</li><li>Спроектировал версионируемые REST API с DTO, политиками доступа и документацией Swagger; админ-панель на Filament.</li><li>Следил за качеством кода: PHPUnit, PHPStan/Larastan, PHP CS Fixer, pre-commit-хуки GrumPHP.</li></ul>
+      <div class="stack"><b>Стек:</b> PHP 8, Laravel 8, PostgreSQL, Redis, Docker</div>
+    </div>
+    <div class="item">
+      <div class="row"><div><span class="role">Senior Full Stack Developer</span> · <span class="org">Cryptorobotics</span><span class="muted">, удалённо</span></div>
+      <div class="date">2018 – 2020</div></div>
+      <ul><li>Сделал раздел торговых ботов в облачном торговом терминале для криптобирж (Binance, Bybit, OKX и др.): список ботов, создание и редактирование, баланс и прибыль, Top Bots, умные стратегии, калькулятор и статистика.</li><li>Реализовал сигналы и автоследование, ордера Bybit, шаблоны inverse-фьючерсов; добавил платёжный метод Cardex, промокоды и скидки.</li><li>Сделал разделы админки (боты, подписки, PRO-аккаунты, партнёры, промокоды); мобильная адаптация и локализации (EN, RU, ES, JP, KR).</li></ul>
+      <div class="stack"><b>Стек:</b> PHP, Slim 3, Smarty, MySQL, Redis</div>
+    </div>
+    <div class="item">
+      <div class="row"><div><span class="role">Full Stack Developer</span> · <span class="org">BibeCoffee</span><span class="muted">, IoT-стартап, Афины</span></div>
+      <div class="date">фев 2018 – дек 2018</div></div>
+      <ul><li>Сделал API телеметрии для IoT-модулей кофемашин (чашки в день и месяц, прогноз на месяц, расход воды, очистка, GPS, статус питания).</li><li>Сделал дашборд, клиентов, точки продаж и заказы; уведомления в реальном времени через Redis Pub/Sub, Node.js и Socket.io.</li></ul>
+      <div class="stack"><b>Стек:</b> PHP, Yii2, MySQL, Redis, Node.js, Socket.io, Bootstrap, jQuery</div>
+    </div>
+    <div class="item">
+      <div class="row"><div><span class="role">Full Stack Web Developer</span> · <span class="org">Фриланс</span></div>
+      <div class="date">авг 2014 – июл 2016</div></div>
+      <ul><li>Делал сайты для частных клиентов и малого бизнеса от дизайна до запуска: лендинги, корпоративные сайты, интернет-магазины.</li><li>Верстал адаптивные страницы по макетам, писал бэкенды на PHP и MySQL с формами, админками и каталогами товаров.</li><li>Работал напрямую с клиентами: требования, оценки, сдача.</li></ul>
+      <div class="stack"><b>Стек:</b> HTML5, CSS3, JavaScript, jQuery, Bootstrap, PHP, MySQL</div>
+    </div></section>
+
+<section><h2>Образование</h2>
+    <div class="item"><div class="row"><div><span class="role">Бакалавр, телекоммуникации</span> · <span class="org">Национальный политехнический университет Армении</span></div>
+    <div class="date">2010 – 2014</div></div></div>
+    <div class="item"><div class="row"><div><span class="role">Бакалавр, телекоммуникации</span> · <span class="org">Политехнический университет Турина (Politecnico di Torino)</span></div>
+    <div class="date">2013 – 2014</div></div></div></section>
+<section><h2>Языки</h2><p>Армянский · родной · Русский · свободно · Английский · B2</p></section>
+
+</div></body></html>
