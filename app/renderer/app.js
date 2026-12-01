@@ -182,33 +182,88 @@ async function openDrawer(id, { keepOpen } = {}) {
 }
 
 // ---------- чеклист ----------
-function renderChecklist(root) {
-  root.innerHTML = '';
-  const vs = S.data.vacancies;
-  const ready = vs.filter(v => ['ready_for_review', 'prepared'].includes(v.status)).sort((a, b) => (+b.stack_match || 0) - (+a.stack_match || 0));
-  root.append(h('h2', {}, `К отправке (${ready.length})`));
-  if (!ready.length) root.append(h('div', { class: 'muted' }, 'Подготовленных откликов нет.'));
-  ready.forEach(v => root.append(h('div', { class: 'card' },
-    h('div', { class: 'row' }, h('span', { class: 'title' }, v.company + ': ' + v.role), h('span', { class: 'muted' }, 'match ' + v.stack_match), stBadge(v.status)),
-    h('div', { class: 'small muted', style: 'margin:4px 0 8px' }, v.notes || ''),
-    h('div', { class: 'row' },
+const CL = { view: 'runs', statuses: new Set(['ready_for_review', 'prepared', 'needs_input']), open: new Set(), inited: false };
+const CL_FILTERS = [
+  ['к отправке', ['ready_for_review', 'prepared']], ['нужен ответ', ['needs_input']], ['отправлено', ['applied']],
+  ['ответы/интервью', ['replied', 'interview', 'test_task', 'offer']], ['отказ/тишина', ['rejected', 'ghosted']],
+  ['новые', ['new']], ['пропущено', ['skipped', 'withdrawn']],
+];
+
+// дата и ран вакансии: из папки applications/<дата>/run-<N>/..., иначе по дате находки
+function runKey(v) {
+  const m = /applications\/(\d{4}-\d{2}-\d{2})\/(?:run-(\d+)\/)?/.exec((v.folder || '').replace(/\\/g, '/'));
+  if (m) return { date: m[1], run: m[2] ? +m[2] : 0 };
+  return { date: v.date_found || '—', run: -1 };
+}
+const runTitle = r => r > 0 ? `Ран ${r}` : r === 0 ? 'Подготовлено (до разбивки на раны)' : 'Записано без подготовки';
+
+function clCard(v, compact) {
+  const actions = ['ready_for_review', 'prepared'].includes(v.status);
+  const head = h('div', { class: 'row' }, h('span', { class: 'title' }, v.company + ': ' + v.role), h('span', { class: 'muted' }, 'match ' + (v.stack_match || '–')), stBadge(v.status),
+    v.date_applied ? h('span', { class: 'muted small' }, 'отправлено ' + v.date_applied) : null);
+  if (compact && !actions) return h('div', { class: 'card', style: 'cursor:pointer;padding:6px 12px', onclick: () => openDrawer(v.id) }, head);
+  return h('div', { class: 'card' }, head,
+    v.notes ? h('div', { class: 'small muted', style: 'margin:4px 0 8px' }, v.notes) : null,
+    h('div', { class: 'row', style: 'margin-top:6px' },
       v.url ? h('button', { class: 'btn', onclick: () => window.api.openUrl(v.url) }, 'Вакансия') : null,
       v.folder ? h('button', { class: 'btn', onclick: () => window.api.openPath(v.folder + '/apply.md') }, 'apply.md') : null,
       v.folder ? h('button', { class: 'btn', onclick: () => window.api.openPath(v.folder) }, 'Папка с CV') : null,
       h('button', { class: 'btn', onclick: () => openDrawer(v.id) }, 'Карточка'),
-      h('span', { class: 'spacer', style: 'flex:1' }),
-      h('button', { class: 'btn ok', onclick: async () => { await window.api.sent(v.id); reload(); } }, 'Отправил'),
-      h('button', { class: 'btn', onclick: async () => { await window.api.skip(v.id); reload(); } }, 'Пропускаю')))));
+      h('span', { style: 'flex:1' }),
+      actions ? h('button', { class: 'btn ok', onclick: async () => { await window.api.sent(v.id); reload(); } }, 'Отправил') : null,
+      actions ? h('button', { class: 'btn', onclick: async () => { await window.api.skip(v.id); reload(); } }, 'Пропускаю') : null));
+}
 
-  const ni = vs.filter(v => v.status === 'needs_input');
-  if (ni.length) root.append(h('h3', {}, `Нужен ваш ответ (${ni.length})`),
-    h('div', { class: 'row' }, h('span', { class: 'muted' }, 'Вакансии ждут ответов: '), link('открыть вопросы', () => switchTab('questions'))));
+function renderChecklist(root) {
+  root.innerHTML = '';
+  const vs = S.data.vacancies;
+  const ready = vs.filter(v => ['ready_for_review', 'prepared'].includes(v.status)).length;
+  root.append(
+    h('div', { class: 'row', style: 'margin-bottom:10px' }, h('h2', { style: 'margin:0' }, 'Чеклист'),
+      h('button', { class: 'btn' + (CL.view === 'runs' ? ' primary' : ''), onclick: () => { CL.view = 'runs'; renderChecklist(root); } }, 'По датам и ранам'),
+      h('button', { class: 'btn' + (CL.view === 'waiting' ? ' primary' : ''), onclick: () => { CL.view = 'waiting'; renderChecklist(root); } }, 'Ждём ответа'),
+      h('span', { class: 'muted small' }, `к отправке сейчас: ${ready}`)));
+  if (CL.view === 'waiting') return renderWaiting(root);
 
-  const waiting = vs.filter(v => v.status === 'applied').sort((a, b) => String(a.date_applied).localeCompare(String(b.date_applied)));
-  root.append(h('h3', {}, `Ждём ответа (${waiting.length})`));
-  waiting.slice(0, 60).forEach(v => {
+  // фильтр статусов
+  root.append(h('div', { class: 'chips' }, ...CL_FILTERS.map(([title, sts]) => {
+    const on = sts.every(s => CL.statuses.has(s));
+    const n = vs.filter(v => sts.includes(v.status)).length;
+    return h('span', { class: 'chip' + (on ? ' on' : ''), onclick: () => { sts.forEach(s => on ? CL.statuses.delete(s) : CL.statuses.add(s)); renderChecklist(root); } }, title, h('span', { class: 'n' }, n));
+  })));
+
+  // группы: дата -> ран
+  const groups = {};
+  vs.filter(v => CL.statuses.has(v.status)).forEach(v => {
+    const { date, run } = runKey(v);
+    ((groups[date] ||= {})[run] ||= []).push(v);
+  });
+  const dates = Object.keys(groups).sort().reverse();
+  if (!dates.length) return root.append(h('div', { class: 'muted' }, 'Ничего не найдено по выбранным статусам.'));
+  if (!CL.inited) { CL.inited = true; if (dates[0]) CL.open.add(dates[0]); }
+
+  dates.forEach(date => {
+    const runs = Object.keys(groups[date]).map(Number).sort((a, b) => b - a);
+    const total = runs.reduce((n, r) => n + groups[date][r].length, 0);
+    const toSend = runs.reduce((n, r) => n + groups[date][r].filter(v => ['ready_for_review', 'prepared'].includes(v.status)).length, 0);
+    const opened = CL.open.has(date);
+    root.append(h('div', { class: 'card', style: 'background:#eef2fb;cursor:pointer;margin-top:12px', onclick: () => { opened ? CL.open.delete(date) : CL.open.add(date); renderChecklist(root); } },
+      h('div', { class: 'row' }, h('span', { class: 'title' }, (opened ? '▾ ' : '▸ ') + date), h('span', { class: 'muted' }, `${total} вак.`),
+        toSend ? h('span', { class: 'st ready_for_review' }, `к отправке: ${toSend}`) : null)));
+    if (!opened) return;
+    runs.forEach(r => {
+      root.append(h('h3', { style: 'margin:10px 0 6px 6px' }, `${runTitle(r)} · ${groups[date][r].length}`));
+      groups[date][r].sort((a, b) => (+b.stack_match || 0) - (+a.stack_match || 0)).forEach(v => root.append(h('div', { style: 'margin-left:6px' }, clCard(v, true))));
+    });
+  });
+}
+
+function renderWaiting(root) {
+  const waiting = S.data.vacancies.filter(v => v.status === 'applied').sort((a, b) => String(a.date_applied).localeCompare(String(b.date_applied)));
+  root.append(h('h3', {}, `Ждём ответа (${waiting.length}), старые сверху`));
+  waiting.forEach(v => {
     const d = daysSince(v.date_applied);
-    root.append(h('div', { class: 'card', onclick: () => openDrawer(v.id), style: 'cursor:pointer' },
+    root.append(h('div', { class: 'card', onclick: () => openDrawer(v.id), style: 'cursor:pointer;padding:6px 12px' },
       h('span', { class: 'title' }, v.company), ' · ', v.role, h('span', { class: 'muted small' }, `  ${v.date_applied || ''}${d != null ? ` (${d} дн.)` : ''}`),
       d != null && d >= 7 ? h('span', { class: 'st rejected', style: 'margin-left:8px' }, d >= 21 ? 'ghosted?' : 'follow-up') : null));
   });
