@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const data = require('./lib/data');
 const store = require('./lib/store');
+const checklist = require('./lib/checklist');
 const { Runner } = require('./lib/runner');
 
 const ICON = path.join(__dirname, 'icon.png');
@@ -58,7 +59,16 @@ function startRun(kind, label, prompt) {
 
 const PROMPTS = {
   hunt: () => '/hunt',
-  sync: () => '/sync-sheets',
+  sync: marks => {
+    if (!marks.length) return '/sync-sheets';
+    const files = [...new Set(marks.map(m => m.file).filter(Boolean))];
+    const rows = marks.map(m => `- ${m.company}: ${m.role} (id ${m.id}) → ${m.action === 'sent' ? 'ОТПРАВИЛ ' + m.date : 'ПРОПУСКАЮ, причина: ' + m.reason}`);
+    return [
+      'Пользователь заполнил чеклист' + (files.length > 1 ? 'ы' : '') + ': ' + (files.join(', ') || 'checklists/') + '. Он отметил в приложении (чекбоксы в файле уже проставлены, трекер обновлён через tracker.mjs):',
+      ...rows, '',
+      'Сделай: 1) прочитай эти файлы чеклиста и сверь отметки с трекером (Отправил → applied + date_applied, Пропускаю → skipped с причиной в notes); если что-то расходится, исправь через node tracker/tracker.mjs; 2) выполни /sync-sheets; 3) коротко отчитайся, что синхронизировано.',
+    ].join('\n');
+  },
   prepare: id => `/prepare-application ${id}`,
   inbox: () => '/inbox',
 };
@@ -87,13 +97,25 @@ handle('vacancy:update', async (id, fields) => { const r = await data.updateVaca
 handle('vacancy:history', id => data.loadAll().history.filter(h => h.id === id));
 handle('blacklist:add', (company, reason) => data.addBlacklist(company, reason));
 handle('blacklist:remove', company => data.runTracker(['unblacklist', '--company', company]));
+const findVac = id => data.loadAll().vacancies.find(v => v.id === id);
 handle('checklist:sent', async id => {
+  const v = findVac(id), date = todayStr();
   const r = await data.updateVacancy(id, { status: 'applied', date_applied: 'today' });
   await data.logHistory(id, 'app', 'out', 'Отклик отправлен пользователем (отметка в приложении)');
-  store.sync.bump();
-  return r;
+  const file = v ? checklist.mark(v, 'sent', { date }) : null;
+  store.sync.bump({ id, company: v && v.company, role: v && v.role, action: 'sent', date, file });
+  return { ...r, file };
 });
-handle('checklist:skip', async id => { const r = await data.updateVacancy(id, { status: 'skipped' }); store.sync.bump(); return r; });
+handle('checklist:skip', async (id, reason) => {
+  const v = findVac(id), date = todayStr();
+  reason = String(reason || '').trim() || 'без причины';
+  const fields = { status: 'skipped' };
+  if (v) fields.notes = ((v.notes ? v.notes + ' | ' : '') + 'Пропущено: ' + reason).slice(0, 1000);
+  const r = await data.updateVacancy(id, fields);
+  const file = v ? checklist.mark(v, 'skip', { reason }) : null;
+  store.sync.bump({ id, company: v && v.company, role: v && v.role, action: 'skip', reason, date, file });
+  return { ...r, file };
+});
 
 handle('doc:read', rel => {
   const full = path.resolve(data.ROOT, rel);
@@ -116,7 +138,7 @@ handle('reminders:remove', id => { store.reminders.remove(id); });
 
 handle('run:state', () => ({ running: runner.running, info: runner.info, last: lastRun, log: logBuf }));
 handle('run:hunt', () => startRun('hunt', 'Hunt (обход площадок)', PROMPTS.hunt()));
-handle('run:sync', () => startRun('sync', 'Синхронизация с Google Sheets', PROMPTS.sync()));
+handle('run:sync', () => startRun('sync', 'Синхронизация с Google Sheets', PROMPTS.sync(store.sync.get().marks || [])));
 handle('run:inbox', () => startRun('inbox', 'Inbox (входящие)', PROMPTS.inbox()));
 handle('run:prepare', id => startRun('prepare', `Подготовка отклика ${id}`, PROMPTS.prepare(id)));
 handle('run:custom', text => startRun('custom', 'Свободный запрос', String(text).slice(0, 4000)));

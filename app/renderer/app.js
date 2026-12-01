@@ -197,6 +197,18 @@ function runKey(v) {
 }
 const runTitle = r => r > 0 ? `Ран ${r}` : r === 0 ? 'Подготовлено (до разбивки на раны)' : 'Записано без подготовки';
 
+// Пропуск: сначала поле «почему», затем запись в файл чеклиста и трекер
+function skipForm(card, v) {
+  if (card.querySelector('.skipform')) return;
+  const inp = h('input', { type: 'text', placeholder: 'Почему пропускаю?', style: 'flex:1;min-width:260px' });
+  const go = async () => { const r = await window.api.skip(v.id, inp.value.trim() || 'без причины'); reload(); };
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') go(); });
+  card.append(h('div', { class: 'row skipform', style: 'margin-top:8px' }, inp,
+    h('button', { class: 'btn primary', onclick: go }, 'Подтвердить'),
+    h('button', { class: 'btn', onclick: e => e.target.closest('.skipform').remove() }, 'Отмена')));
+  inp.focus();
+}
+
 function clCard(v, compact) {
   const actions = ['ready_for_review', 'prepared'].includes(v.status);
   const head = h('div', { class: 'row' }, h('span', { class: 'title' }, v.company + ': ' + v.role), h('span', { class: 'muted' }, 'match ' + (v.stack_match || '–')), stBadge(v.status),
@@ -211,7 +223,7 @@ function clCard(v, compact) {
       h('button', { class: 'btn', onclick: () => openDrawer(v.id) }, 'Карточка'),
       h('span', { style: 'flex:1' }),
       actions ? h('button', { class: 'btn ok', onclick: async () => { await window.api.sent(v.id); reload(); } }, 'Отправил') : null,
-      actions ? h('button', { class: 'btn', onclick: async () => { await window.api.skip(v.id); reload(); } }, 'Пропускаю') : null));
+      actions ? h('button', { class: 'btn', onclick: ev => skipForm(ev.target.closest('.card'), v) }, 'Пропускаю') : null));
 }
 
 // Кнопка синхронизации с Google Sheets (запускает /sync-sheets через Claude)
