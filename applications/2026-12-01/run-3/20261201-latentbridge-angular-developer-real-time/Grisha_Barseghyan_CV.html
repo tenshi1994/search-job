@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Grisha Barseghyan · CV</title>
+<style>
+  @page { size: A4; margin: 14mm 15mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, "Helvetica Neue", sans-serif; font-size: 10.5pt; line-height: 1.38; color: #1d1d1f; margin: 0; }
+  .page { max-width: 180mm; margin: 0 auto; }
+  header > div { min-width: 0; }
+  header { display: flex; gap: 14px; align-items: center; border-bottom: 1.5px solid #1d1d1f; padding-bottom: 8px; margin-bottom: 4px; }
+  header img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+  h1 { font-size: 20pt; margin: 0; letter-spacing: -0.3px; }
+  .title { font-size: 12pt; font-weight: 600; color: #3a3a3c; margin: 2px 0 4px; }
+  .contacts { font-size: 9.5pt; color: #3a3a3c; line-height: 1.5; }
+  .contacts { display: flex; flex-wrap: wrap; row-gap: 1px; }
+  .ci { white-space: nowrap; }
+  .ci:not(:last-child)::after { content: "·"; margin: 0 7px; color: #8e8e93; }
+  a { color: inherit; text-decoration: none; }
+  h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: 0.8px; margin: 12px 0 5px; color: #1d1d1f; border-bottom: 0.5px solid #c7c7cc; padding-bottom: 2px; }
+  p { margin: 0 0 4px; }
+  ul { margin: 3px 0 0; padding-left: 16px; }
+  li { margin: 1px 0; }
+  ul.skills { list-style: none; padding: 0; }
+  .item { margin-bottom: 8px; break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+  .role { font-weight: 700; }
+  .org { font-weight: 600; }
+  .muted { color: #636366; }
+  .date { color: #636366; font-size: 9.5pt; white-space: nowrap; }
+  .stack { font-size: 9.5pt; color: #3a3a3c; margin-top: 2px; }
+</style></head>
+<body><div class="page">
+<header>
+  
+  <div><h1>Grisha Barseghyan</h1><div class="title">Senior Angular Developer (Angular · TypeScript · RxJS · WebSockets)</div><div class="contacts"><span class="ci">Yerevan, Armenia · Remote (UTC+4)</span><span class="ci"><a href="mailto:grisha.barseghyan@gmail.com">grisha.barseghyan@gmail.com</a></span><span class="ci">+374 55 712369</span><span class="ci"><a href="https://t.me/tenshiok">@tenshiok</a></span><span class="ci"><a href="https://linkedin.com/in/grisha-barseghyan-3a3984147">linkedin.com/in/grisha-barseghyan-3a3984147</a></span><span class="ci"><a href="https://github.com/tenshi1994/code-samples">github.com/tenshi1994/code-samples</a></span></div></div>
+</header>
+<section><h2>Summary</h2><p>Senior Full Stack Developer with 12 years of experience, focused on Angular and TypeScript. Built the Angular admin panel and trader portal of a second-generation Forex / Prop Firm CRM used by 40+ brokers, integrated with REST APIs (Node.js / NestJS) with authentication and role-based access. Experience with real-time features: WebSockets (Socket.io) and Redis Pub/Sub notifications, live dashboards and customer-facing portals. Writes maintainable code, reviews pull requests, mentors junior developers and works with GitLab CI/CD pipelines. Uses AI-assisted tools (Cursor, Claude) daily.</p></section>
+<section><h2>Skills</h2><ul class="skills"><li><b>Frontend:</b> Angular, TypeScript, JavaScript, RxJS, WebSockets (Socket.io), HTML5, CSS3, SCSS, Responsive design, React, Vue.js, Next.js, AngularJS</li><li><b>Backend &amp; APIs:</b> REST API, Node.js, NestJS, Express, PHP, Laravel, Authentication (JWT, 2FA), Role-based access, Swagger</li><li><b>Data &amp; Infra:</b> Redis (Pub/Sub), PostgreSQL, MySQL, MongoDB, Docker, GitLab CI, CI/CD, Nginx, AWS</li><li><b>Tools &amp; Practices:</b> Git, Jira, Postman, Mocha / Chai (E2E tests), Code review, Mentoring, AI-assisted development (Cursor, Claude)</li></ul></section>
+<section><h2>Experience</h2>
+    <div class="item">
+      <div class="row"><div><span class="role">Senior Full Stack Developer</span> · <span class="org">Kenmore Design</span><span class="muted">, Remote</span></div>
+      <div class="date">Late 2020 – Oct 2026</div></div>
+      <ul><li>Developed the second-generation Forex / Prop Firm CRM platform (since 2023) for retail and prop-trading brokers (MT4, MT5, cTrader, DXtrade): Angular admin panel and trader portal, Node.js / NestJS API. Clients ranged from brokers with under 2,000 traders to 80,000+; 40+ brokers at peak.</li><li>Maintained CentOS servers and deployments; ran code reviews and mentored junior developers.</li><li>Built a loyalty program: trader tiers based on monthly trading volume, points, cashback, reports and email notifications.</li><li>Delivered bonus systems: deposit bonuses, refer-a-friend, JPY bonuses, Turbo Deposit, trading contests.</li><li>Integrated automated client verification (SumSub AutoKYC), CampaignMonitor and HubSpot.</li><li>Built mass-mailing tools with country and language filters, send queues and rate limits.</li><li>Reworked withdrawal flows: large-withdrawal process, checks, bank details, finance notifications.</li><li>Wrote MT4 bulk account update scripts and report exports; rebranded the CRM and Traders Room for clients.</li></ul>
+      <div class="stack"><b>Stack:</b> Node.js, NestJS, Express, TypeScript, Angular, Vue.js, React, PHP, Laravel, MongoDB, MySQL, Redis, AWS, MetaTrader 4/5, cTrader, GitLab CI, CentOS, Nginx</div>
+    </div>
+    <div class="item">
+      <div class="row"><div><span class="role">Senior Full Stack Developer</span> · <span class="org">Doxx</span><span class="muted">, Part-time project</span></div>
+      <div class="date">May 2024 – Dec 2024</div></div>
+      <ul><li>Built a new corporate website for an IT systems integrator on a Yii2 admin module I wrote from scratch: inline page editing and multilingual content driven by JSON configs (services, industries, bundles, partners, lead forms).</li></ul>
+      <div class="stack"><b>Stack:</b> PHP 8, Yii2, MySQL, SCSS, JavaScript</div>
+    </div>
+    <div class="item">
+      <div class="row"><div><span class="role">Senior Full Stack Developer</span> · <span class="org">Diavant</span><span class="muted">, Part-time project</span></div>
+      <div class="date">Aug 2022 – Dec 2022</div></div>
+      <ul><li>Built the website of a medical equipment supplier from scratch on a Yii2 admin module I wrote (inline page editing, multilingual content, JSON configs), plus a product catalog and an equipment configurator.</li></ul>
+      <div class="stack"><b>Stack:</b> PHP 8, Yii2, MySQL, JavaScript, CKEditor 5, SCSS</div>
+    </div>
+    <div class="item">
+      <div class="row"><div><span class="role">Senior Full Stack Developer</span> · <span class="org">Lovata (project: Aduna)</span><span class="muted">, Remote</span></div>
+      <div class="date">2020</div></div>
+      <ul><li>Built the backend of Aduna, a B2B SaaS platform that aggregates school data into analytics and predictive models, on Laravel 8 / PHP 8 with a modular architecture: schools, report dashboards and widgets, comments, notifications, permissions, file storage.</li><li>Designed versioned REST APIs with DTOs, access policies and Swagger docs; built the admin panel on Filament.</li><li>Maintained code quality with PHPUnit, PHPStan/Larastan, PHP CS Fixer and GrumPHP pre-commit hooks.</li></ul>
+      <div class="stack"><b>Stack:</b> PHP 8, Laravel 8, PostgreSQL, Redis, Docker, Laravel Sail, Sanctum, Spatie Permission</div>
+    </div>
+    <div class="item">
+      <div class="row"><div><span class="role">Senior Full Stack Developer</span> · <span class="org">Cryptorobotics</span><span class="muted">, Remote</span></div>
+      <div class="date">2018 – 2020</div></div>
+      <ul><li>Built the trading bots section of a cloud trading terminal for crypto exchanges (Binance, Bybit, OKX and others): bot list, create and edit, balance and profit, Top Bots, smart strategies, calculator and statistics.</li><li>Implemented signals and auto-follow, Bybit orders, inverse futures templates, chart history intervals.</li><li>Added the Cardex payment method, payment popup, promo code and discount system.</li><li>Built admin panel sections (bots, subscriptions, PRO accounts, partners, promo codes); delivered mobile adaptation and localizations (EN, RU, ES, JP, KR).</li></ul>
+      <div class="stack"><b>Stack:</b> PHP, Slim 3, Smarty, MySQL, Redis, JWT, 2FA (Google Authenticator), PHPMailer</div>
+    </div>
+    <div class="item">
+      <div class="row"><div><span class="role">Full Stack Developer</span> · <span class="org">BibeCoffee</span><span class="muted">, Athens-based IoT startup</span></div>
+      <div class="date">Feb 2018 – Dec 2018</div></div>
+      <ul><li>Built the telemetry API for coffee machine IoT modules (cups per day and month, monthly forecast, water use, cleaning, GPS, power status).</li><li>Built the dashboard, customers, points of sale and orders; real-time notifications via Redis Pub/Sub, Node.js and Socket.io.</li></ul>
+      <div class="stack"><b>Stack:</b> PHP, Yii2, MySQL, Redis, Node.js, Socket.io, Bootstrap, jQuery</div>
+    </div></section>
+
+<section><h2>Education</h2>
+    <div class="item"><div class="row"><div><span class="role">Bachelor, Telecommunications</span> · <span class="org">National Polytechnic University of Armenia</span></div>
+    <div class="date">2010 – 2014</div></div></div>
+    <div class="item"><div class="row"><div><span class="role">Bachelor, Telecommunications</span> · <span class="org">Politecnico di Torino</span></div>
+    <div class="date">2013 – 2014</div></div></div></section>
+<section><h2>Languages</h2><p>Armenian · Native · Russian · Fluent · English · B2</p></section>
+
+</div></body></html>

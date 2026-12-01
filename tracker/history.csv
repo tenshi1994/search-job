@@ -129,3 +129,19 @@
 2026-12-01,20261201-customer-solutions-team-lead-senior-fullstack-e,CUSTOMER SOLUTIONS LTD,hh,out,Автоотклик hh.ru + сопроводительное (автоотклик)
 2026-12-01,20261201-madout-games-backend-developer-gamedev,MadOut Games,hh,out,Автоотклик hh.ru + сопроводительное (автоотклик)
 2026-12-01,20261201-fuse-service-senior-full-stack-mobile-dev,Fuse Service Inc.,hh,out,Автоотклик hh.ru + сопроводительное
+2026-12-01,20261201-open-source-scheduli-senior-fullstack-engineer-ty,Cal.com,hirify,out,"Ручной отклик пользователя, подтверждено пользователем"
+2026-12-01,20261128-talana-labs-backend-razrabotchik-backend,Talana Labs LTD,hh,in,"Отказ от работодателя (hh.ru), сообщил пользователь"
+2026-12-01,20261128-talana-labs-fullstack-razrabotchik-fulls,Talana Labs LTD,hh,in,"Отказ от работодателя (hh.ru), сообщил пользователь"
+2026-12-01,20261201-alfa-labs-full-stack-developer-in-fint,Alfa Labs,hirehi,out,"Отклик отправлен пользователем 2026-11-21 (hirehi, вне трекера)"
+2026-12-01,20261201-alfa-labs-full-stack-developer-in-fint,Alfa Labs,email,in,"Рекрутер Yana (yana@alfa-labs.com): CV заинтересовал, компания UK, спрашивает про английский; предлагает интервью 30 мин с Hiring Manager + 10 мин с ней, просит время"
+2026-12-01,20261201-alfa-labs-full-stack-developer-in-fint,Alfa Labs,email,draft,"Подготовлен черновик ответа (английский B2, UTC+4), не отправлен"
+2026-12-01,20261201-alfa-labs-full-stack-developer-in-fint,Alfa Labs,email,out,"Уточнение: первое письмо Yana отправлено пользователем по email 21.11 (не через форму hirehi), CV приложено; в письме честно указано: Kafka не использовал, вопрос про контракторов вне ЕС"
+2026-12-01,20261201-alfa-labs-full-stack-developer-in-fint,Alfa Labs,email,in,"Yana спросила ожидаемую месячную ставку (full-time B2B, USD/EUR)"
+2026-12-01,20261201-alfa-labs-full-stack-developer-in-fint,Alfa Labs,email,out,"Пользователь ответил: ожидание $4000/мес B2B, готов обсуждать"
+2026-12-01,20261201-alfa-labs-full-stack-developer-in-fint,Alfa Labs,email,in,Yana: CV передан hiring manager на рассмотрение
+2026-12-01,20261201-alfa-labs-full-stack-developer-in-fint,Alfa Labs,email,out,Пользователь поблагодарил
+2026-12-01,20261201-alfa-labs-full-stack-developer-in-fint,Alfa Labs,email,out,"Пользователь ответил Yana: английский B1-B2, ежедневно с клиентами и в команде, доступен в будни 10:00-19:00 (Ереван, UTC+4), просит прислать слоты на интервью (30 мин HM + 10 мин рекрутер)"
+2026-12-01,20261201-mojam-senior-php-engineer-php-lara,MOJAM,hirify,draft,"Форма mojam.co заполнена до Send, CV и сопроводительное в apply.md, ждёт пользователя"
+2026-12-01,20261201-latentbridge-angular-developer-real-time,LatentBridge,hirify,draft,"Форма careers.latentbridge.com заполнена до Submit, CV загружено, нужна CAPTCHA от пользователя"
+2026-12-01,20261201-braver-it-node-js-fullstack-engineer-w,BRAVER IT,hirehi,draft,"Подготовлены CV и сопроводительное, кнопка HireHi не нажата, ждёт пользователя"
+2026-12-01,20261201-futbolnyy-klub-dinam-full-stack-razrabotchik-php,Футбольный клуб Динамо-Москва,hh,out,"Пользователь откликнулся ранее (hh «Вы откликнулись»), записано при обходе"
