@@ -55,4 +55,12 @@ const reminders = {
   due(today) { return reminders.all().filter(r => !r.done && r.date <= today); },
 };
 
-module.exports = { DIR, QFILE, RFILE, questions, reminders };
+// Сколько изменений сделано в приложении после последней синхронизации с Google Sheets
+const SFILE = path.join(DIR, 'sync-state.json');
+const sync = {
+  get: () => readJson(SFILE, { pending: 0, last: null }),
+  bump() { const s = sync.get(); s.pending = (s.pending || 0) + 1; writeJson(SFILE, s); },
+  reset() { writeJson(SFILE, { pending: 0, last: new Date().toISOString() }); },
+};
+
+module.exports = { DIR, QFILE, RFILE, questions, reminders, sync };

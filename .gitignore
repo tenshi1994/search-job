@@ -13,3 +13,4 @@ config/telegram/
 session.json
 app/queue/questions.json
 app/queue/reminders.json
+app/queue/sync-state.json

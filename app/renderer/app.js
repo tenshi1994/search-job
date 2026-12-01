@@ -214,6 +214,18 @@ function clCard(v, compact) {
       actions ? h('button', { class: 'btn', onclick: async () => { await window.api.skip(v.id); reload(); } }, 'Пропускаю') : null));
 }
 
+// Кнопка синхронизации с Google Sheets (запускает /sync-sheets через Claude)
+function syncButton() {
+  const pend = (S.data.syncState && S.data.syncState.pending) || 0;
+  const busy = S.run.running && S.run.info && S.run.info.kind === 'sync';
+  const last = S.data.syncState && S.data.syncState.last;
+  return h('div', { class: 'row' },
+    last ? h('span', { class: 'muted small' }, 'синхронизировано: ' + new Date(last).toLocaleString()) : null,
+    h('button', { class: 'btn' + (pend ? ' primary' : ''), disabled: S.run.running, title: 'Запускает /sync-sheets: CSV → Google Sheets',
+      onclick: async () => { const r = await window.api.sync(); if (!r.ok) alert(r.error); else reload(); } },
+      busy ? 'Синхронизация идёт…' : 'Синхронизировать с Sheets' + (pend ? ` (${pend})` : '')));
+}
+
 function renderChecklist(root) {
   root.innerHTML = '';
   const vs = S.data.vacancies;
@@ -222,7 +234,9 @@ function renderChecklist(root) {
     h('div', { class: 'row', style: 'margin-bottom:10px' }, h('h2', { style: 'margin:0' }, 'Чеклист'),
       h('button', { class: 'btn' + (CL.view === 'runs' ? ' primary' : ''), onclick: () => { CL.view = 'runs'; renderChecklist(root); } }, 'По датам и ранам'),
       h('button', { class: 'btn' + (CL.view === 'waiting' ? ' primary' : ''), onclick: () => { CL.view = 'waiting'; renderChecklist(root); } }, 'Ждём ответа'),
-      h('span', { class: 'muted small' }, `к отправке сейчас: ${ready}`)));
+      h('span', { class: 'muted small' }, `к отправке сейчас: ${ready}`),
+      h('span', { style: 'flex:1' }),
+      syncButton()));
   if (CL.view === 'waiting') return renderWaiting(root);
 
   // фильтр статусов
@@ -382,7 +396,7 @@ function updateRunStatus() {
 // ---------- события ----------
 window.api.onChanged(() => reload());
 window.api.onLog(ev => { logLine(ev); });
-window.api.onStarted(info => { S.run = { running: true, info, last: S.run.last }; renderChrome(); if (S.tab === 'run') renderRun($('#tab-run')); });
+window.api.onStarted(info => { S.run = { running: true, info, last: S.run.last }; renderChrome(); if (S.tab === 'run') renderRun($('#tab-run')); if (S.tab === 'checklist') renderChecklist($('#tab-checklist')); });
 window.api.onDone(async ({ info, pending }) => {
   S.run = { running: false, info: null, last: info };
   await reload();

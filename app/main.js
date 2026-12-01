@@ -41,6 +41,7 @@ function watchFiles() {
 runner.on('log', ev => { logBuf.push(ev); if (logBuf.length > 1500) logBuf.shift(); send('run:log', ev); });
 runner.on('done', info => {
   lastRun = info;
+  if (info.kind === 'sync' && !info.error) store.sync.reset();
   const pending = store.questions.all().filter(q => q.answer === null);
   send('run:done', { info, pending: pending.length });
   notify(info.error ? 'Ран завершился с ошибкой' : 'Ран завершён',
@@ -81,17 +82,18 @@ function resumePrompt(items) {
 // ---------- IPC ----------
 const handle = (ch, fn) => ipcMain.handle(ch, (_e, ...a) => fn(...a));
 
-handle('data:load', () => ({ ...data.loadAll(), reminders: store.reminders.all(), root: data.ROOT }));
-handle('vacancy:update', (id, fields) => data.updateVacancy(id, fields));
+handle('data:load', () => ({ ...data.loadAll(), reminders: store.reminders.all(), syncState: store.sync.get(), root: data.ROOT }));
+handle('vacancy:update', async (id, fields) => { const r = await data.updateVacancy(id, fields); if (r.code === 0) store.sync.bump(); return r; });
 handle('vacancy:history', id => data.loadAll().history.filter(h => h.id === id));
 handle('blacklist:add', (company, reason) => data.addBlacklist(company, reason));
 handle('blacklist:remove', company => data.runTracker(['unblacklist', '--company', company]));
 handle('checklist:sent', async id => {
   const r = await data.updateVacancy(id, { status: 'applied', date_applied: 'today' });
   await data.logHistory(id, 'app', 'out', 'Отклик отправлен пользователем (отметка в приложении)');
+  store.sync.bump();
   return r;
 });
-handle('checklist:skip', id => data.updateVacancy(id, { status: 'skipped' }));
+handle('checklist:skip', async id => { const r = await data.updateVacancy(id, { status: 'skipped' }); store.sync.bump(); return r; });
 
 handle('doc:read', rel => {
   const full = path.resolve(data.ROOT, rel);
