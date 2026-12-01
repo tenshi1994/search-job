@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Поиск работы</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<style>
+  body { font: 14px system-ui, sans-serif; margin: 0; background: #f6f7f9; color: #1c1f24; }
+  header { padding: 12px 20px; background: #fff; border-bottom: 1px solid #e1e4e8; display: flex; gap: 24px; align-items: baseline; }
+  h1 { font-size: 18px; margin: 0; }
+  .muted { color: #6a737d; }
+  main { padding: 16px 20px; }
+  table { border-collapse: collapse; width: 100%; background: #fff; }
+  th, td { padding: 6px 10px; border-bottom: 1px solid #eef0f2; text-align: left; vertical-align: top; }
+  th { background: #fafbfc; }
+</style>
+</head>
+<body>
+<header><h1>Поиск работы</h1><span id="stats" class="muted">загрузка…</span></header>
+<main>
+  <table>
+    <thead><tr><th>Компания</th><th>Роль</th><th>Match</th><th>Статус</th><th>Источник</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

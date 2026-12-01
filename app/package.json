@@ -1,0 +1,13 @@
+{
+  "name": "job-search-app",
+  "version": "0.1.0",
+  "description": "Десктоп-оболочка для поиска работы поверх tracker/*.csv",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^45.5.0"
+  }
+}

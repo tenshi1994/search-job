@@ -11,3 +11,4 @@ applications/**/cv.html
 config/telegram/
 *.session
 session.json
+app/queue/questions.json
