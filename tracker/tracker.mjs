@@ -8,6 +8,7 @@
 //   node tracker/tracker.mjs list   [--sheet ...] [--status new] [--company ...] [--min-match 70]
 //   node tracker/tracker.mjs stats
 //   node tracker/tracker.mjs blacklist --company "..." --reason "..."
+//   node tracker/tracker.mjs unblacklist --company "..."
 //
 // Коды выхода: 0 — ок, 1 — ошибка, 2 — дубль, 3 — компания в блэклисте, 4 — вакансия старше MAX_AGE_DAYS.
 
@@ -253,6 +254,15 @@ const cmds = {
     rows.push({ company: a.company, reason: a.reason || '', date_added: today() });
     save('blacklist', rows);
     console.log(`BLACKLISTED: ${a.company}`);
+  },
+
+  unblacklist(a) {
+    if (!a.company) die('Нужно --company');
+    const rows = load('blacklist');
+    const left = rows.filter(b => normCompany(b.company) !== normCompany(a.company));
+    if (left.length === rows.length) { console.log('Не найдено в блэклисте'); return; }
+    save('blacklist', left);
+    console.log(`UNBLACKLISTED: ${a.company}`);
   },
 
   init() {

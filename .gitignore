@@ -12,3 +12,4 @@ config/telegram/
 *.session
 session.json
 app/queue/questions.json
+app/queue/reminders.json

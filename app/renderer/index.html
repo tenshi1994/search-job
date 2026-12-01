@@ -4,25 +4,30 @@
 <meta charset="utf-8">
 <title>Поиск работы</title>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
-<style>
-  body { font: 14px system-ui, sans-serif; margin: 0; background: #f6f7f9; color: #1c1f24; }
-  header { padding: 12px 20px; background: #fff; border-bottom: 1px solid #e1e4e8; display: flex; gap: 24px; align-items: baseline; }
-  h1 { font-size: 18px; margin: 0; }
-  .muted { color: #6a737d; }
-  main { padding: 16px 20px; }
-  table { border-collapse: collapse; width: 100%; background: #fff; }
-  th, td { padding: 6px 10px; border-bottom: 1px solid #eef0f2; text-align: left; vertical-align: top; }
-  th { background: #fafbfc; }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><h1>Поиск работы</h1><span id="stats" class="muted">загрузка…</span></header>
-<main>
-  <table>
-    <thead><tr><th>Компания</th><th>Роль</th><th>Match</th><th>Статус</th><th>Источник</th></tr></thead>
-    <tbody id="rows"></tbody>
-  </table>
-</main>
+<div id="app">
+  <nav id="nav">
+    <div class="brand">Поиск работы</div>
+    <button data-tab="vacancies" class="active">Вакансии</button>
+    <button data-tab="checklist">Чеклист <span class="badge" id="b-checklist"></span></button>
+    <button data-tab="questions">Вопросы <span class="badge warn" id="b-questions"></span></button>
+    <button data-tab="blacklist">Блэклист</button>
+    <button data-tab="run">Запуск <span class="dot" id="b-run"></span></button>
+    <div class="spacer"></div>
+    <div id="nav-stats" class="muted small"></div>
+  </nav>
+  <main id="main">
+    <div id="reminders"></div>
+    <section id="tab-vacancies"></section>
+    <section id="tab-checklist" hidden></section>
+    <section id="tab-questions" hidden></section>
+    <section id="tab-blacklist" hidden></section>
+    <section id="tab-run" hidden></section>
+  </main>
+</div>
+<div id="modal" hidden><div class="modal-box"><div id="modal-body"></div></div></div>
 <script src="app.js"></script>
 </body>
 </html>
