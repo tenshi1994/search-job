@@ -158,3 +158,21 @@
 2026-12-02,20261202-conveythis-ai-marketing-engineer-php-la,ConveyThis,site,out,Отклик через форму ConveyThis с CV и ответом Why ConveyThis
 2026-12-02,20261201-ip-nazarenko-dmitriy-senior-backend-php-laravel-r,ИП Назаренко Дмитрий (GB Agency),hh,out,"Отклик пользователя на hh.ru, риск: требование гражданство РФ и банк РФ"
 2026-12-02,20261202-ip-nazarenko-dmitriy-senior-fullstack-php-laravel,ИП Назаренко Дмитрий Денисович,hh,out,"Отклик пользователя на hh.ru, риск: требование гражданство РФ и банк РФ"
+2026-12-02,20261202-php-symfony-fintech-senior-lead-php-symfony,"PHP Symfony fintech (Telegram, рекрутер)",app,out,Отклик отправлен пользователем (отметка в приложении)
+2026-12-02,20261202-wiserbrand-senior-software-engineer-nod,WiserBrand,app,out,Отклик отправлен пользователем (отметка в приложении)
+2026-12-02,20261201-madout-games-backend-developer-gamedev,MadOut Games,hh,in,Отказ
+2026-12-02,20261202-work-in-startups-php-senior-fullstack-php-vue-dev,"Work in Startups (PHP+Vue, AI Agents)",linkedin,out,"Запрос в контакты рекрутеру отправлен пользователем, ждём принятия"
+2026-12-02,20261129-n-ix-domain-manageme-senior-php-full-stack-engine,N-iX (domain management client),email,in,"N-iX: отказ, нужны кандидаты из Европы/Украины, релокация не рассматривается"
+2026-12-02,20261202-work-in-startups-php-senior-fullstack-php-vue-dev,"Work in Startups (PHP+Vue, AI Agents)",app,out,Отклик отправлен пользователем (отметка в приложении)
+2026-12-02,20261202-ox-security-senior-backend-engineer-vibe,OX Security,site,out,Отклик на OX Security отправлен пользователем через форму сайта
+2026-12-02,20261129-neofamily-senior-backend-php-laravel-o,NeoFamily,hh,in,Отказ работодателя по вакансии hh.ru/vacancy/139890421
+2026-12-02,20261201-alfa-labs-full-stack-developer-in-fint,Alfa Labs,email,in,"Yana предлагает интервью завтра 03.12 в 12:00 GMT+2 (= 14:00 Ереван), или позже"
+2026-12-02,20261201-alfa-labs-full-stack-developer-in-fint,Alfa Labs,email,draft,"Черновик: подтверждение 03.12 14:00 Ереван (12:00 GMT+2), не отправлен"
+2026-12-02,20261202-php-symfony-fintech-senior-lead-php-symfony,"PHP Symfony fintech (Telegram, рекрутер)",telegram,in,"Рекрутер в Telegram (@leadhrig): 5 уточняющих вопросов (Symfony, payment flow, high-risk, AI-кейс, Claude Code/MCP) и готовность выйти сразу"
+2026-12-02,20261202-php-symfony-fintech-senior-lead-php-symfony,"PHP Symfony fintech (Telegram, рекрутер)",telegram,out,"Пользователь отправил развёрнутые ответы рекрутеру (Symfony честно, payment flow + идемпотентность, high-risk, AI-кейс, Claude Code, готов сразу)"
+2026-12-02,20261202-work-in-startups-php-senior-fullstack-php-vue-dev,"Work in Startups (PHP+Vue, AI Agents)",linkedin,in,"Asja Khrushcheva (рекрутер, LinkedIn): вопрос про full-time vs доп. проект, затем когда можешь выйти"
+2026-12-02,20261202-work-in-startups-php-senior-fullstack-php-vue-dev,"Work in Startups (PHP+Vue, AI Agents)",linkedin,out,"Пользователь ответил: ищет основную full-time (long-term/B2B ок), удалёнка"
+2026-12-02,20261202-work-in-startups-php-senior-fullstack-php-vue-dev,"Work in Startups (PHP+Vue, AI Agents)",linkedin,draft,"Черновик: готов выйти сразу, не отправлен"
+2026-12-02,20261202-php-symfony-fintech-senior-lead-php-symfony,"PHP Symfony fintech (Telegram, рекрутер)",telegram,in,"Рекрутер: отказ, заказчику нужен жёсткий коммерческий опыт Symfony; профиль под Laravel/fintech/payments сильный, контакт сохранит. Вакансия на hirify в архиве"
+2026-12-02,20261202-top-selection-riteyl-fullstack-php-vue-senior,"Top Selection (ритейл, PHP+Vue)",telegram,out,"Отклик отправлен пользователем в Telegram: @tenedius (рекрутер, Top Selection), резюме + скрининг"
+2026-12-02,20261202-russervis-senior-full-stack-razrabotch,Руссервис,hh.ru,out,Автоотклик на hh.ru с сопроводительным (без участия пользователя)
