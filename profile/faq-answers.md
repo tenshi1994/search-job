@@ -18,6 +18,7 @@
 | Years of experience with Vue / React / Angular | Angular: ~3 года (с 2023; AngularJS в 2016–2017). React: коммерческий, эпизодически (Cryptorobotics 2018–2020, Kenmore). Vue: 4–5 лет (Kenmore) |
 | Years of experience with TypeScript | ~5 лет |
 | Total years of experience | 12 лет |
+| Age / Возраст | 32 (сообщил пользователь 2026-12-02) |
 | Years of experience with MySQL / PostgreSQL / MongoDB / Redis | MySQL: 12 лет; Redis: ~9; MongoDB: ~9; PostgreSQL: ~6 (Lovata, 2020). Подтвердить при вопросе |
 | How did you hear about us | Указать площадку, где найдена вакансия |
 | Why do you want to join us | Писать только по фактам о компании со страницы вакансии/сайта, 2–3 предложения. Нет фактов — спросить меня |

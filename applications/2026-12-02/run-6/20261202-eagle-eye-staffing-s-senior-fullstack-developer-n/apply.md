@@ -12,3 +12,6 @@
 - Имя: Grisha Barseghyan
 - Email: grisha.barseghyan@gmail.com
 - CV: файл выше
+
+## Форма открыта в Chrome (02.12)
+Форма на сайте скрыта и открывается кнопкой «Zaaplikuj teraz» (всплывающее окно «Aplikuj»). Заполнено: имя, email, CV загружен («Załączono CV»). Осталось поставить три галочки согласий и нажать «Wyślij aplikację» (делаешь ты). Если окно закрылось: открой https://eagleeyestaffing.com/pl/oferty/298, нажми «Zaaplikuj teraz» и загрузи CV из папки выше.
