@@ -22,7 +22,11 @@ function mark(v, action, { date, reason } = {}) {
     let hit = false;
     for (let i = 0; i < lines.length; i++) {
       let L = lines[i];
-      if (!/Пропускаю/.test(L) || !keys.some(k => L.includes(k))) continue;
+      if (!/Пропускаю/.test(L)) continue;
+      // id/папка могут стоять не в строке с чекбоксом, а ниже в блоке вакансии (до следующего чекбокса или заголовка)
+      let block = L;
+      for (let j = i + 1; j < lines.length && !/Пропускаю/.test(lines[j]) && !/^#{1,6}\s/.test(lines[j]); j++) block += '\n' + lines[j];
+      if (!keys.some(k => block.includes(k))) continue;
       if (action === 'sent') L = L.replace(/\[ \](\s*Отправ\S*)/, (_m, w) => `[x]${w} (${date})`);
       else L = L.replace(/\[ \](\s*Пропускаю)/, (_m, w) => `[x]${w}: ${String(reason || 'без причины').replace(/[\r\n]+/g, ' ')}`);
       if (L === lines[i]) continue;
