@@ -6,7 +6,7 @@
 | Подача | https://01.tech/application/senior-backend-developer-node-js (3 шага: контакты, предпочтения, CV) |
 | Формат | remote Global или офис с релокацией, fulltime, iGaming (WL-платформа, sportsbook), зарплата не указана |
 | CV | applications/2026-12-02/run-6/20261202-01tech-senior-backend-developer-nod/Grisha_Barseghyan_CV.pdf (ATS 100%, PASS) |
-| Заметки | Добавлено вне резюме: Prometheus (знаю). Опыта high-load (десятки тысяч RPS) в профиле нет, не заявлял. Нужен ответ: обязательное поле Age в форме |
+| Заметки | Добавлено вне резюме: Prometheus (знаю). High-load добавлен в профиль 02.12 (без цифр RPS). Нужен ответ: обязательное поле Age в форме |
 
 ## Поля формы, шаг 1
 - First name: Grisha · Last name: Barseghyan

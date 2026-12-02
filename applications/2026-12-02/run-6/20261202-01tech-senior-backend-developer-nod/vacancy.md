@@ -7,6 +7,7 @@ Remote Global (или офис, релокация), fulltime, iGaming (WL-пл�
 - Prometheus (мониторинг, близок к Grafana): знаю.
 
 ## ATS-ключевые слова
+high-load, high load
 Node.js, Node
 TypeScript
 NestJS
@@ -19,5 +20,3 @@ AWS
 Prometheus
 Grafana
 
-## ATS-исключения
-- high-load: опыт высоких нагрузок (десятки тысяч RPS) не подтверждён профилем
