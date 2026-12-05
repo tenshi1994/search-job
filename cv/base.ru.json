@@ -2,7 +2,7 @@
   "lang": "ru",
   "fileName": "Grisha_Barseghyan",
   "name": "Гриша Барсегян",
-  "title": "Senior Backend / Fullstack-разработчик (Node.js · NestJS · PHP · Laravel)",
+  "title": "Senior Fullstack-разработчик (Node.js · NestJS · TypeScript · React · Angular · PHP · Laravel)",
   "photo": "",
   "contacts": {
     "location": "Ереван, Армения · удалённо (UTC+4)",
@@ -13,7 +13,7 @@
     "github": "github.com/tenshi1994/code-samples",
     "website": ""
   },
-  "summary": "Senior Backend-разработчик, 12 лет опыта в создании веб-платформ, CRM и API. Последние годы работал над CRM для форекс- и проп-трейдинг-компаний (десятки брокеров): платежи, KYC, интеграции. Сильные стороны: Node.js (NestJS, Express) и PHP (Laravel, Yii2); также Angular, Vue.js, React, Next.js, MetaTrader 4/5, cTrader, CentOS, code review и менторинг. Написал переиспользуемый админ-модуль на Yii2 для inline-редактирования контента. Ежедневно работаю с AI-инструментами (Cursor, Claude). Изучаю Go.",
+  "summary": "Fullstack-разработчик, 12 лет опыта в создании веб-платформ, CRM и API. Одинаково работаю с экосистемой TypeScript (Node.js, NestJS, Express, Next.js, React, Angular, Vue.js) и с PHP (Laravel, Yii2). Последние годы делал CRM для форекс- и проп-трейдинг-компаний (десятки брокеров): платежи, KYC, интеграции, MetaTrader 4/5, cTrader. Администрировал CentOS-серверы, проводил code review и менторил джунов. Написал переиспользуемый админ-модуль на Yii2 для inline-редактирования контента. Ежедневно работаю с AI-инструментами (Cursor, Claude). Сейчас изучаю Python и FastAPI на личных проектах.",
   "skills": [
     {
       "group": "Backend",
@@ -27,6 +27,8 @@
         "Symfony",
         "Doctrine",
         "CodeIgniter",
+        "Python (learning)",
+        "FastAPI (learning)",
         "проектирование REST API",
         "Swagger"
       ]
@@ -35,10 +37,10 @@
       "group": "Frontend",
       "items": [
         "TypeScript",
-        "Angular",
-        "Vue.js",
         "React",
         "Next.js",
+        "Angular",
+        "Vue.js",
         "React Native (learning)"
       ]
     },
@@ -73,8 +75,7 @@
         "менторинг",
         "AI-assisted development (Cursor, Claude)",
         "Agentic AI systems",
-        "High-load (высоконагруженные системы)",
-        "Go (learning)"
+        "High-load (высоконагруженные системы)"
       ]
     }
   ],

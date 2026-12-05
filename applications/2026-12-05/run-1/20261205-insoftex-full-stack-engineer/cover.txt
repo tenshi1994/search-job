@@ -1,0 +1,3 @@
+Hi, I'm applying for the Full-Stack Engineer role. I have 12 years of commercial development, mostly TypeScript and Node.js (NestJS) with React and Angular on the frontend and PostgreSQL behind them. For the last few years I built Forex and prop-trading CRM platforms used by dozens of brokers: payments, KYC, third-party integrations, queues. I work with Docker, GitLab CI and AWS S3, and I have built agentic AI systems and LLM API integrations. I'm in Yerevan (UTC+4), working remotely, and can start right away.
+
+Grisha Barseghyan

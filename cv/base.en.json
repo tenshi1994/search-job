@@ -2,7 +2,7 @@
   "lang": "en",
   "fileName": "Grisha_Barseghyan",
   "name": "Grisha Barseghyan",
-  "title": "Senior Backend / Full Stack Developer (Node.js · NestJS · PHP · Laravel)",
+  "title": "Senior Full Stack Developer (Node.js · NestJS · TypeScript · React · Angular · PHP · Laravel)",
   "photo": "",
   "contacts": {
     "location": "Yerevan, Armenia · Remote (UTC+4)",
@@ -13,7 +13,7 @@
     "github": "github.com/tenshi1994/code-samples",
     "website": ""
   },
-  "summary": "Senior Backend Developer with 12 years of experience building web platforms, CRMs and APIs. Recently worked on forex and prop-trading CRM systems used by dozens of brokers, including payment, KYC and third-party integrations. Strong in Node.js (NestJS, Express) and PHP (Laravel, Yii2), with experience in Angular, Vue.js, React, Next.js, MetaTrader 4/5 and cTrader integrations, CentOS server administration, code review and mentoring. Built a reusable Yii2 admin module for inline content editing and reused it across corporate sites and landing pages. Uses AI-assisted development tools (Cursor, Claude) daily. Currently learning Go.",
+  "summary": "Full Stack Developer with 12 years of experience building web platforms, CRMs and APIs. Work equally in the TypeScript ecosystem (Node.js, NestJS, Express, Next.js, React, Angular, Vue.js) and in PHP (Laravel, Yii2). Recently built forex and prop-trading CRM systems used by dozens of brokers, with payments, KYC, third-party integrations and MetaTrader 4/5 and cTrader connections. Administered CentOS servers, ran code reviews and mentored junior developers. Built a reusable Yii2 admin module for inline content editing and reused it across corporate sites and landing pages. Uses AI-assisted development tools (Cursor, Claude) daily. Currently learning Python and FastAPI through personal projects.",
   "skills": [
     {
       "group": "Backend",
@@ -27,6 +27,8 @@
         "Symfony",
         "Doctrine",
         "CodeIgniter",
+        "Python (learning)",
+        "FastAPI (learning)",
         "REST API design",
         "Swagger"
       ]
@@ -35,10 +37,10 @@
       "group": "Frontend",
       "items": [
         "TypeScript",
-        "Angular",
-        "Vue.js",
         "React",
         "Next.js",
+        "Angular",
+        "Vue.js",
         "React Native (learning)"
       ]
     },
@@ -73,8 +75,7 @@
         "Mentoring",
         "AI-assisted development (Cursor, Claude)",
         "Agentic AI systems",
-        "High-load systems",
-        "Go (learning)"
+        "High-load systems"
       ]
     }
   ],
