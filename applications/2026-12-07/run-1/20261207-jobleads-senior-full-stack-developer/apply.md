@@ -12,3 +12,15 @@ Hello! I'm applying for the Senior Full Stack Developer (PHP) role. I have 12 ye
 Grisha Barseghyan
 Telegram: @tenshiok
 http://linkedin.com/in/grisha-barseghyan-3a3984147
+
+## Форма на Personio (заполнена в Chrome 2026-12-07, Submit не нажат)
+Реальная форма подачи: https://jobleads.jobs.personio.de/job/2349512/apply (кнопка Apply на Just Join IT ведёт сюда)
+- **Внимание:** на Personio вакансия названа «fully remote within Europe», дата публикации на JJIT 17.11.2026 (старше 7 дней)
+- Symfony, годы опыта: **ПУСТО, нужен твой ответ** (в профиле «знаю» без лет, не выдумываю)
+- Vue.js годы: 4-5 years (по профилю, Kenmore)
+- AI tooling: Cursor and Claude Code every day... (текст в форме)
+- Что убрал бы из требований: Vue.js with SSR (Nuxt не было в проде)
+- Salary expectation (EUR gross/год): 34000 (по профилю $3000/мес, ниже вилки 65-75k, можно поднять)
+- Location: Yerevan, Armenia · LinkedIn: http://linkedin.com/in/grisha-barseghyan-3a3984147
+- Core hours 10:00-16:00 CET: Yes (это 13:00-19:00 по Еревану)
+- CV: Grisha_Barseghyan_CV.pdf загружен
