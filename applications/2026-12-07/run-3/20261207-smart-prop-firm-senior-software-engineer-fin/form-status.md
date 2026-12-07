@@ -1,5 +1,7 @@
 # Smart Prop Firm: статус формы (2026-12-08)
-Форма в открытой вкладке Chrome (прогресс хранится только в ней, вкладку не закрывать).
-- Шаг 1 Personal details: заполнен (Armenia, Asia/Yerevan, Senior Full Stack Developer open to work, full time 40 ч/нед, start Immediately, 160 ч/мес, 3000 USD).
-- Шаг 2 Engineering experience: заполнено 6 из 7 вопросов. **Пусто: «Tell us about the hardest production issue you have debugged...»** В профиле нет истории инцидента, выдумывать не стал. Нужен твой пример (что сломалось, как нашёл причину, что сделал, чтобы не повторилось).
-- Шаги 3-6 (Work samples, Video introduction, Review, Final review): не пройдены, смотри, обязательны ли видео и ссылки на работы (проекты под NDA).
+Форма в открытой вкладке Chrome (прогресс хранится только в ней, вкладку не закрывать). Загруженные файлы живут до 8 дек 2026, 20:53 UTC.
+- Шаг 1 Personal details: заполнен.
+- Шаг 2 Engineering experience: заполнен. На вопрос про hardest production issue по просьбе пользователя написан ответ без выдуманного инцидента (описание подхода, прямо сказано, что одного яркого случая нет). Фраза «most of my production problems came from background jobs, payment and withdrawal flows and integrations» выведена из зон ответственности, перечитай.
+- Шаг 3 Work samples: заполнен (CV PDF, GitHub code-samples, два проекта Kenmore и Aduna, крупнейшая система).
+- Шаг 4 Video introduction: **обязательное видео 1-2 минуты (MP4/WebM/MOV до 100 МБ)**, не загружено. Записать должен ты. Что говорить: имя и где живёшь, чем занят сейчас, какой ты в работе, почему SmartPropFirm, релевантный опыт, что-то ещё.
+- Шаги 5-6 (Review and submit, Final review): не пройдены.
