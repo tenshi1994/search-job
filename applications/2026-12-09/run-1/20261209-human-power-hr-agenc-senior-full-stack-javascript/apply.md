@@ -14,3 +14,7 @@ I'm in Armenia (UTC+4) and can start right away. I'm also open to your PHP/Larav
 
 Grisha Barseghyan
 http://linkedin.com/in/grisha-barseghyan-3a3984147
+
+## Подача (обновлено 09.12)
+
+Форма на https://www.careers-page.com/human-power/job/QV697VV6/apply (ссылка из «Show contacts» на Hirify). Заполнены имя, email, телефон, Cover Letter, прикреплён CV. Галочка «agree to terms and privacy policy» и кнопка Apply за пользователем.
